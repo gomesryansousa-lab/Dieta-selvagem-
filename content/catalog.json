@@ -1,0 +1,4590 @@
+{
+  "receitas": {
+    "title": "Receitas naturais",
+    "items": [
+      {
+        "title": "Mingau de banana e canela",
+        "category": "Café da manhã",
+        "minutes": 8,
+        "ingredients": [
+          "3 colheres de aveia",
+          "1 banana",
+          "¾ xícara de leite",
+          "1 pitada de canela"
+        ],
+        "steps": [
+          "Amasse metade da banana.",
+          "Cozinhe com o leite e a aveia por 5 minutos, mexendo.",
+          "Sirva com rodelas da banana e canela."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, aveia",
+        "swap": "Prefira bananas maduras da variedade local.",
+        "reviewStatus": "pending",
+        "id": "receitas:1",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Cuscuz com ovo mexido",
+        "category": "Café da manhã",
+        "minutes": 22,
+        "ingredients": [
+          "½ xícara de flocão",
+          "¼ xícara de água",
+          "1 ovo",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Umedeça o flocão e aguarde 10 minutos.",
+          "Cozinhe na cuscuzeira por 8 minutos.",
+          "Mexa o ovo no azeite até firmar e sirva sobre o cuscuz."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:2",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Tapioca de queijo e tomate",
+        "category": "Café da manhã",
+        "minutes": 8,
+        "ingredients": [
+          "3 colheres de goma hidratada",
+          "1 fatia de queijo minas",
+          "½ tomate"
+        ],
+        "steps": [
+          "Espalhe a goma na frigideira aquecida.",
+          "Quando unir, distribua queijo e tomate em fatias.",
+          "Dobre e deixe aquecer."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:3",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Omelete de couve",
+        "category": "Café da manhã",
+        "minutes": 12,
+        "ingredients": [
+          "2 ovos",
+          "1 folha de couve",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Corte a couve em tiras finas e refogue.",
+          "Bata os ovos, despeje por cima e tampe em fogo baixo até firmar por completo."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:4",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Iogurte de mamão e linhaça",
+        "category": "Café da manhã",
+        "minutes": 5,
+        "ingredients": [
+          "1 pote de iogurte natural",
+          "½ mamão papaia",
+          "1 colher de chá de linhaça moída"
+        ],
+        "steps": [
+          "Retire as sementes do mamão.",
+          "Corte a polpa e sirva com o iogurte e a linhaça."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Use coalhada natural sem açúcar.",
+        "reviewStatus": "pending",
+        "id": "receitas:5",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Panqueca de maçã",
+        "category": "Café da manhã",
+        "minutes": 15,
+        "ingredients": [
+          "1 maçã pequena",
+          "1 ovo",
+          "2 colheres de aveia",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Rale a maçã e esprema ligeiramente.",
+          "Misture com ovo e aveia.",
+          "Doure porções em frigideira untada dos dois lados até o centro firmar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo, aveia",
+        "swap": "Use pera da estação.",
+        "reviewStatus": "pending",
+        "id": "receitas:6",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Batata-doce com ricota e cebolinha",
+        "category": "Café da manhã",
+        "minutes": 20,
+        "ingredients": [
+          "1 batata-doce pequena",
+          "2 colheres de ricota",
+          "1 ramo de cebolinha"
+        ],
+        "steps": [
+          "Corte a batata em cubos e cozinhe até ficar macia.",
+          "Escorra, cubra com a ricota amassada e a cebolinha picada."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Amasse um pedaço de queijo branco disponível.",
+        "reviewStatus": "pending",
+        "id": "receitas:7",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Pão com pasta de grão-de-bico",
+        "category": "Café da manhã",
+        "minutes": 7,
+        "ingredients": [
+          "1 pão francês",
+          "⅓ xícara de grão-de-bico cozido",
+          "1 colher de chá de limão",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Amasse o grão com limão, azeite e uma colher de água.",
+          "Abra o pão e espalhe a pasta."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "trigo",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:8",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Crepioca de espinafre",
+        "category": "Café da manhã",
+        "minutes": 12,
+        "ingredients": [
+          "1 ovo",
+          "2 colheres de goma hidratada",
+          "½ xícara de espinafre",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue o espinafre picado.",
+          "Bata o ovo com a goma e junte à panela.",
+          "Cozinhe dos dois lados até firmar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:9",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Aveia amanhecida com manga",
+        "category": "Café da manhã",
+        "minutes": 5,
+        "ingredients": [
+          "3 colheres de aveia",
+          "½ xícara de leite",
+          "½ manga"
+        ],
+        "steps": [
+          "Misture a aveia e o leite em pote tampado.",
+          "Refrigere por 8 horas.",
+          "Acrescente a manga em cubos ao servir."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, aveia",
+        "swap": "Escolha flocos de aveia a granel com procedência identificada.",
+        "reviewStatus": "pending",
+        "id": "receitas:10",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Polenta cremosa com queijo",
+        "category": "Café da manhã",
+        "minutes": 20,
+        "ingredients": [
+          "3 colheres de fubá",
+          "1 xícara de água",
+          "1 fatia de queijo minas"
+        ],
+        "steps": [
+          "Dissolva o fubá na água fria.",
+          "Cozinhe mexendo até ficar macio, respeitando o tempo da embalagem.",
+          "Finalize com queijo picado."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:11",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Cuscuz doce de coco",
+        "category": "Café da manhã",
+        "minutes": 20,
+        "ingredients": [
+          "½ xícara de flocão",
+          "¼ xícara de água",
+          "1 colher de coco ralado",
+          "½ banana"
+        ],
+        "steps": [
+          "Hidrate o flocão com água e coco por 10 minutos.",
+          "Cozinhe no vapor por 8 minutos.",
+          "Sirva com a banana amassada."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use coco fresco ralado.",
+        "reviewStatus": "pending",
+        "id": "receitas:12",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Pão dourado com ovo e cheiro-verde",
+        "category": "Café da manhã",
+        "minutes": 10,
+        "ingredients": [
+          "1 fatia grossa de pão",
+          "1 ovo",
+          "1 colher de leite",
+          "1 ramo de salsa",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Bata o ovo com leite e salsa.",
+          "Passe o pão nessa mistura e doure os dois lados em frigideira untada, até cozinhar o ovo."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, ovo, trigo",
+        "swap": "Use cebolinha picada.",
+        "reviewStatus": "pending",
+        "id": "receitas:13",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Vitamina de abacate e cacau",
+        "category": "Café da manhã",
+        "minutes": 5,
+        "ingredients": [
+          "¼ abacate pequeno",
+          "1 xícara de leite",
+          "1 colher de chá de cacau"
+        ],
+        "steps": [
+          "Bata a polpa com leite e cacau até ficar uniforme.",
+          "Sirva logo após bater."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:14",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Aipim com ovos e coentro",
+        "category": "Café da manhã",
+        "minutes": 10,
+        "ingredients": [
+          "½ xícara de macaxeira de mesa cozida",
+          "1 ovo",
+          "1 ramo de coentro",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Retire a fibra central da macaxeira e aqueça-a.",
+          "Mexa o ovo na frigideira com óleo até firmar.",
+          "Sirva com coentro picado."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:15",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Sanduíche frio de cenoura e queijo",
+        "category": "Café da manhã",
+        "minutes": 7,
+        "ingredients": [
+          "2 fatias de pão",
+          "½ cenoura pequena",
+          "1 fatia de queijo branco",
+          "1 colher de iogurte"
+        ],
+        "steps": [
+          "Rale a cenoura e misture com iogurte.",
+          "Recheie o pão com a pasta e o queijo."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, trigo",
+        "swap": "Use coalhada natural sem açúcar.",
+        "reviewStatus": "pending",
+        "id": "receitas:16",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Iogurte com abacaxi grelhado",
+        "category": "Café da manhã",
+        "minutes": 10,
+        "ingredients": [
+          "1 rodela de abacaxi",
+          "1 pote de iogurte",
+          "1 colher de aveia"
+        ],
+        "steps": [
+          "Doure o abacaxi dos dois lados em frigideira antiaderente.",
+          "Pique e sirva com iogurte e aveia."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, aveia",
+        "swap": "Use coalhada natural sem açúcar.",
+        "reviewStatus": "pending",
+        "id": "receitas:17",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Banana-da-terra na frigideira",
+        "category": "Café da manhã",
+        "minutes": 15,
+        "ingredients": [
+          "1 banana-da-terra madura",
+          "1 fatia de queijo coalho",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Fatie a banana e cozinhe em frigideira untada, virando até ficar macia.",
+          "Doure o queijo e sirva sobre as fatias."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:18",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Bolo de caneca de cacau",
+        "category": "Café da manhã",
+        "minutes": 6,
+        "ingredients": [
+          "1 banana amassada",
+          "1 ovo",
+          "2 colheres de aveia",
+          "1 colher de chá de cacau"
+        ],
+        "steps": [
+          "Misture tudo numa caneca grande até integrar.",
+          "Aqueça no micro-ondas em intervalos de 30 segundos até o centro cozinhar por completo."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo, trigo, aveia",
+        "swap": "Prefira bananas maduras da variedade local.",
+        "reviewStatus": "pending",
+        "id": "receitas:19",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Torrada de sardinha e limão",
+        "category": "Café da manhã",
+        "minutes": 8,
+        "ingredients": [
+          "1 fatia de pão",
+          "½ lata de sardinha escorrida",
+          "1 colher de chá de limão",
+          "1 ramo de salsa"
+        ],
+        "steps": [
+          "Torre o pão.",
+          "Amasse a sardinha com limão e salsa picada.",
+          "Distribua sobre a torrada."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe, trigo",
+        "swap": "Use cebolinha picada.",
+        "reviewStatus": "pending",
+        "id": "receitas:20",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Papa de milho com coco",
+        "category": "Café da manhã",
+        "minutes": 15,
+        "ingredients": [
+          "½ xícara de milho cozido",
+          "½ xícara de leite",
+          "1 colher de coco ralado"
+        ],
+        "steps": [
+          "Bata o milho com o leite e passe por peneira.",
+          "Cozinhe o creme em fogo baixo, mexendo até engrossar.",
+          "Finalize com coco."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Use coco fresco ralado.",
+        "reviewStatus": "pending",
+        "id": "receitas:21",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Ovos assados no tomate",
+        "category": "Café da manhã",
+        "minutes": 28,
+        "ingredients": [
+          "1 tomate grande",
+          "1 ovo pequeno",
+          "1 pitada de orégano"
+        ],
+        "steps": [
+          "Retire parte da polpa do tomate e acomode-o em ramequim.",
+          "Quebre o ovo dentro e asse a 190 °C até clara e gema firmarem.",
+          "Polvilhe orégano."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:22",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Cuscuz com frango e pimentão",
+        "category": "Café da manhã",
+        "minutes": 10,
+        "ingredients": [
+          "½ xícara de cuscuz cozido",
+          "⅓ xícara de frango cozido desfiado",
+          "¼ pimentão",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue o pimentão picado.",
+          "Acrescente o frango e o cuscuz esfarelado com um pouco de água.",
+          "Tampe e aqueça por completo."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:23",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Pudim de chia e goiaba",
+        "category": "Café da manhã",
+        "minutes": 8,
+        "ingredients": [
+          "½ xícara de leite",
+          "1½ colher de chia",
+          "1 goiaba"
+        ],
+        "steps": [
+          "Misture leite e chia, mexa novamente após 5 minutos e deixe tampado na geladeira por 4 horas.",
+          "Finalize com goiaba picada."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:24",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Pão com feijão-branco e ervas",
+        "category": "Café da manhã",
+        "minutes": 7,
+        "ingredients": [
+          "1 pão pequeno",
+          "⅓ xícara de feijão-branco cozido",
+          "1 colher de chá de azeite",
+          "1 ramo de manjericão"
+        ],
+        "steps": [
+          "Amasse os grãos com azeite e algumas gotas de água.",
+          "Pique o manjericão e incorpore.",
+          "Recheie o pão."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "trigo",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:25",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Panquequinha de milho verde",
+        "category": "Café da manhã",
+        "minutes": 14,
+        "ingredients": [
+          "⅓ xícara de milho cozido",
+          "1 ovo",
+          "1 colher de fubá",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Bata milho, ovo e fubá.",
+          "Espalhe pequenas porções em frigideira untada.",
+          "Vire quando firmar e cozinhe o outro lado."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:26",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Batata com ovo pochê firme",
+        "category": "Café da manhã",
+        "minutes": 20,
+        "ingredients": [
+          "1 batata pequena",
+          "1 ovo",
+          "1 ramo de salsa"
+        ],
+        "steps": [
+          "Cozinhe a batata em cubos até amaciar e escorra.",
+          "Em outra panela, deslize o ovo sobre água em fervura suave até clara e gema estarem firmes.",
+          "Sirva com salsa."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Use cebolinha picada.",
+        "reviewStatus": "pending",
+        "id": "receitas:27",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Tigela de melão e amendoim",
+        "category": "Café da manhã",
+        "minutes": 5,
+        "ingredients": [
+          "1 xícara de melão",
+          "1 pote de iogurte",
+          "1 colher de amendoim torrado sem sal"
+        ],
+        "steps": [
+          "Corte o melão em cubos.",
+          "Cubra com iogurte e amendoim picado na hora de servir."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, amendoim",
+        "swap": "Use coalhada natural sem açúcar.",
+        "reviewStatus": "pending",
+        "id": "receitas:28",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Tapioca de cogumelos",
+        "category": "Café da manhã",
+        "minutes": 14,
+        "ingredients": [
+          "3 colheres de goma hidratada",
+          "½ xícara de cogumelos comestíveis fatiados",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Salteie os cogumelos no azeite até dourar.",
+          "Prepare o disco de tapioca em outra frigideira e recheie."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:29",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Arroz-doce com maçã",
+        "category": "Café da manhã",
+        "minutes": 12,
+        "ingredients": [
+          "½ xícara de arroz cozido sem tempero",
+          "½ maçã",
+          "½ xícara de leite",
+          "1 pitada de canela"
+        ],
+        "steps": [
+          "Rale a maçã.",
+          "Cozinhe com arroz e leite em fogo baixo até formar creme.",
+          "Sirva com canela."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Use pera da estação.",
+        "reviewStatus": "pending",
+        "id": "receitas:30",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Arroz com feijão e abóbora dourada",
+        "category": "Almoço",
+        "minutes": 20,
+        "ingredients": [
+          "½ xícara de arroz cozido",
+          "½ xícara de feijão cozido",
+          "1 xícara de abóbora em cubos",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Doure a abóbora no óleo e pingue água até ficar macia.",
+          "Aqueça separadamente arroz e feijão e monte o prato."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:31",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Frango ensopado com quiabo",
+        "category": "Almoço",
+        "minutes": 30,
+        "ingredients": [
+          "120 g de frango em cubos",
+          "5 quiabos",
+          "1 tomate",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Doure o frango no óleo.",
+          "Junte tomate picado e água até metade da carne.",
+          "Tampe e cozinhe.",
+          "Acrescente quiabo fatiado no final e mantenha até o frango cozinhar por inteiro."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:32",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Lentilha com cenoura e arroz",
+        "category": "Almoço",
+        "minutes": 12,
+        "ingredients": [
+          "½ xícara de lentilha cozida",
+          "½ cenoura",
+          "½ xícara de arroz cozido",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue a cebola e a cenoura ralada.",
+          "Junte lentilha e arroz com um pouco de água, mexendo até aquecer."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:33",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Filé de peixe com batatas ao forno",
+        "category": "Almoço",
+        "minutes": 30,
+        "ingredients": [
+          "1 filé de tilápia de 120 g",
+          "1 batata",
+          "½ limão",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Fatie fino a batata e pré-cozinhe por 7 minutos.",
+          "Arrume em assadeira com o peixe, azeite e limão.",
+          "Asse a 200 °C até peixe e batata cozinharem."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:34",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Carne moída com chuchu",
+        "category": "Almoço",
+        "minutes": 25,
+        "ingredients": [
+          "100 g de carne moída",
+          "1 chuchu pequeno",
+          "½ tomate",
+          "¼ cebola"
+        ],
+        "steps": [
+          "Doure a carne com cebola.",
+          "Junte chuchu em cubos, tomate e um pouco de água.",
+          "Tampe até a carne cozinhar completamente e o chuchu amaciar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:35",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Macarrão com sardinha e salsa",
+        "category": "Almoço",
+        "minutes": 18,
+        "ingredients": [
+          "70 g de macarrão",
+          "½ lata de sardinha",
+          "1 tomate",
+          "1 ramo de salsa"
+        ],
+        "steps": [
+          "Cozinhe a massa conforme o pacote.",
+          "Refogue o tomate picado com uma colher de água.",
+          "Junte sardinha, massa escorrida e salsa."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe, trigo",
+        "swap": "Use cebolinha picada.",
+        "reviewStatus": "pending",
+        "id": "receitas:36",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Baião de feijão-fradinho",
+        "category": "Almoço",
+        "minutes": 12,
+        "ingredients": [
+          "½ xícara de feijão-fradinho cozido",
+          "½ xícara de arroz cozido",
+          "1 fatia de queijo coalho",
+          "1 colher de coentro"
+        ],
+        "steps": [
+          "Doure cubos de queijo numa frigideira.",
+          "Misture o feijão e o arroz com um pouco do caldo do cozimento.",
+          "Aqueça e finalize com coentro."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:37",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Abobrinha recheada de ricota",
+        "category": "Almoço",
+        "minutes": 30,
+        "ingredients": [
+          "1 abobrinha pequena",
+          "¼ xícara de ricota",
+          "½ tomate",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Divida a abobrinha e retire parte da polpa.",
+          "Pique a polpa e misture com tomate e ricota.",
+          "Recheie as metades, regue e asse a 200 °C até amaciar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:38",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Picadinho de patinho com vagem",
+        "category": "Almoço",
+        "minutes": 25,
+        "ingredients": [
+          "120 g de patinho em tiras",
+          "½ xícara de vagem",
+          "½ tomate",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Corte a vagem em pedaços.",
+          "Doure a carne, junte tomate e vagem e cozinhe com um pouco de água até ficarem macios."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use músculo cortado em tiras e prolongue o cozimento até amaciar.",
+        "reviewStatus": "pending",
+        "id": "receitas:39",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Salada morna de batata e atum",
+        "category": "Almoço",
+        "minutes": 20,
+        "ingredients": [
+          "1 batata",
+          "½ lata de atum escorrido",
+          "¼ cebola",
+          "1 colher de chá de limão"
+        ],
+        "steps": [
+          "Cozinhe a batata em cubos e escorra.",
+          "Misture ainda morna com atum, cebola bem picada e limão."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe",
+        "swap": "Use a variedade local de limão.",
+        "reviewStatus": "pending",
+        "id": "receitas:40",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Feijão-preto com couve e laranja",
+        "category": "Almoço",
+        "minutes": 10,
+        "ingredients": [
+          "½ xícara de feijão-preto cozido",
+          "2 folhas de couve",
+          "1 laranja",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Aqueça o feijão com um pouco de caldo.",
+          "Refogue a couve em tiras no óleo e sirva com gomos de laranja."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:41",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Escondidinho de frango e macaxeira",
+        "category": "Almoço",
+        "minutes": 20,
+        "ingredients": [
+          "¾ xícara de macaxeira de mesa cozida",
+          "½ xícara de frango cozido desfiado",
+          "½ tomate",
+          "2 colheres de leite"
+        ],
+        "steps": [
+          "Retire a fibra da macaxeira e amasse com leite.",
+          "Aqueça o frango com tomate picado.",
+          "Cubra com purê num refratário e leve ao forno até borbulhar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:42",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Cuscuz marroquino com grão-de-bico",
+        "category": "Almoço",
+        "minutes": 12,
+        "ingredients": [
+          "¼ xícara de cuscuz marroquino",
+          "⅓ xícara de grão-de-bico cozido",
+          "½ pepino",
+          "½ limão"
+        ],
+        "steps": [
+          "Hidrate o cuscuz conforme a embalagem.",
+          "Solte com garfo, acrescente grão-de-bico, pepino em cubos e limão."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "trigo",
+        "swap": "Use a variedade local de limão.",
+        "reviewStatus": "pending",
+        "id": "receitas:43",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Polenta com ragu de lentilha",
+        "category": "Almoço",
+        "minutes": 25,
+        "ingredients": [
+          "3 colheres de fubá",
+          "1 xícara de água",
+          "½ xícara de lentilha cozida",
+          "1 tomate"
+        ],
+        "steps": [
+          "Cozinhe o fubá dissolvido na água pelo tempo indicado no pacote.",
+          "Em outra panela cozinhe tomate picado e lentilha com caldo até engrossar.",
+          "Sirva sobre a polenta."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:44",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Frango com abacaxi na chapa",
+        "category": "Almoço",
+        "minutes": 20,
+        "ingredients": [
+          "120 g de filé de frango",
+          "1 rodela de abacaxi",
+          "1 colher de chá de óleo",
+          "½ limão"
+        ],
+        "steps": [
+          "Tempere o frango com limão e doure no óleo dos dois lados até cozinhar no centro.",
+          "Use utensílios limpos para dourar o abacaxi e servir."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:45",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Arroz de forno com ervilha",
+        "category": "Almoço",
+        "minutes": 20,
+        "ingredients": [
+          "¾ xícara de arroz cozido",
+          "¼ xícara de ervilha cozida",
+          "2 colheres de queijo ralado",
+          "½ tomate"
+        ],
+        "steps": [
+          "Misture arroz, ervilha e tomate em cubos num refratário.",
+          "Adicione um pouco de água, cubra com queijo e leve ao forno quente até borbulhar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:46",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Hambúrguer de feijão e aveia",
+        "category": "Almoço",
+        "minutes": 20,
+        "ingredients": [
+          "¾ xícara de feijão cozido escorrido",
+          "2 colheres de aveia",
+          "¼ cebola ralada",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Amasse o feijão e misture com cebola e aveia.",
+          "Aguarde 5 minutos, modele dois discos pequenos e doure dos dois lados em frigideira untada."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "aveia",
+        "swap": "Escolha flocos de aveia a granel com procedência identificada.",
+        "reviewStatus": "pending",
+        "id": "receitas:47",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Peixe ao molho de coco",
+        "category": "Almoço",
+        "minutes": 22,
+        "ingredients": [
+          "120 g de peixe em cubos",
+          "¼ xícara de leite de coco",
+          "½ tomate",
+          "¼ pimentão"
+        ],
+        "steps": [
+          "Cozinhe tomate e pimentão fatiados com um pouco de água.",
+          "Acrescente peixe e leite de coco.",
+          "Tampe e cozinhe até o peixe ficar opaco por inteiro."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:48",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Frango com repolho e gergelim",
+        "category": "Almoço",
+        "minutes": 18,
+        "ingredients": [
+          "120 g de peito de frango em tiras",
+          "1 xícara de repolho",
+          "½ cenoura",
+          "1 colher de chá de gergelim",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Doure as tiras de frango até cozinhar.",
+          "Acrescente cenoura ralada e repolho fatiado.",
+          "Mexa até murchar e finalize com gergelim."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "gergelim",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:49",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Grão-de-bico com espinafre",
+        "category": "Almoço",
+        "minutes": 15,
+        "ingredients": [
+          "¾ xícara de grão-de-bico cozido",
+          "1 xícara de espinafre",
+          "1 tomate",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Pique e refogue o tomate até desmanchar.",
+          "Junte o grão-de-bico e um pouco do caldo.",
+          "Acrescente o espinafre no final e deixe murchar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:50",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Omelete de forno com legumes",
+        "category": "Almoço",
+        "minutes": 25,
+        "ingredients": [
+          "2 ovos",
+          "¼ xícara de brócolis cozido",
+          "½ cenoura ralada",
+          "1 colher de leite",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Bata os ovos com leite.",
+          "Misture legumes, passe para forma pequena untada e asse a 180 °C até o centro firmar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, ovo",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:51",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Arroz integral com carne e milho",
+        "category": "Almoço",
+        "minutes": 15,
+        "ingredients": [
+          "½ xícara de arroz integral cozido",
+          "100 g de carne moída",
+          "¼ xícara de milho cozido",
+          "¼ cebola"
+        ],
+        "steps": [
+          "Doure a carne com cebola até cozinhar por completo.",
+          "Acrescente arroz, milho e duas colheres de água.",
+          "Tampe e aqueça."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:52",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Abóbora assada com feijão-branco",
+        "category": "Almoço",
+        "minutes": 30,
+        "ingredients": [
+          "1 xícara de abóbora em fatias",
+          "½ xícara de feijão-branco cozido",
+          "½ limão",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Regue a abóbora com metade do azeite e asse a 200 °C até dourar.",
+          "Tempere o feijão com limão e o restante do azeite.",
+          "Sirva junto."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:53",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Filé suíno com maçã",
+        "category": "Almoço",
+        "minutes": 25,
+        "ingredients": [
+          "120 g de lombo suíno em fatias finas",
+          "½ maçã",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Doure o lombo dos dois lados.",
+          "Acrescente cebola e maçã fatiadas com água suficiente para formar molho.",
+          "Cozinhe até a carne ficar completamente cozida."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use pera da estação.",
+        "reviewStatus": "pending",
+        "id": "receitas:54",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Macarrão com brócolis e alho",
+        "category": "Almoço",
+        "minutes": 18,
+        "ingredients": [
+          "70 g de macarrão",
+          "1 xícara de brócolis",
+          "1 dente de alho",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Cozinhe o macarrão e junte o brócolis nos últimos minutos.",
+          "Escorra.",
+          "Doure o alho no azeite e envolva massa e vegetais."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "trigo",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:55",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Berinjela com carne e tomate",
+        "category": "Almoço",
+        "minutes": 25,
+        "ingredients": [
+          "½ berinjela grande",
+          "100 g de carne moída",
+          "1 tomate",
+          "¼ cebola"
+        ],
+        "steps": [
+          "Refogue a carne com a cebola.",
+          "Junte berinjela e tomate em cubos, tampe e deixe cozinhar até a carne estar pronta e o molho encorpar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:56",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Salada de lentilha com ovo",
+        "category": "Almoço",
+        "minutes": 15,
+        "ingredients": [
+          "½ xícara de lentilha cozida",
+          "1 ovo",
+          "½ pepino",
+          "1 colher de chá de limão"
+        ],
+        "steps": [
+          "Cozinhe o ovo até a gema firmar, descasque e corte.",
+          "Misture lentilha, pepino em cubos e limão.",
+          "Sirva com o ovo."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Use a variedade local de limão.",
+        "reviewStatus": "pending",
+        "id": "receitas:57",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Frango ao molho de cenoura",
+        "category": "Almoço",
+        "minutes": 30,
+        "ingredients": [
+          "120 g de frango em cubos",
+          "1 cenoura",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Cozinhe a cenoura e bata com um pouco da água.",
+          "Doure o frango com cebola, junte o creme e cozinhe até o centro da carne ficar pronto."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:58",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Mexido de arroz com ovos e couve",
+        "category": "Almoço",
+        "minutes": 12,
+        "ingredients": [
+          "½ xícara de arroz cozido",
+          "2 ovos",
+          "1 folha de couve",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue a couve picada no óleo.",
+          "Acrescente os ovos batidos e mexa até firmar.",
+          "Junte o arroz e aqueça completamente."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:59",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Sardinha com farofa de cenoura",
+        "category": "Almoço",
+        "minutes": 12,
+        "ingredients": [
+          "½ lata de sardinha",
+          "½ cenoura",
+          "2 colheres de farinha de mandioca",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue a cebola e a cenoura ralada.",
+          "Misture a farinha aos poucos até tostar.",
+          "Aqueça a sardinha e sirva com a farofa."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:60",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Maçã assada com canela",
+        "category": "Lanche",
+        "minutes": 25,
+        "ingredients": [
+          "1 maçã",
+          "1 pitada de canela",
+          "1 colher de água"
+        ],
+        "steps": [
+          "Retire o miolo, polvilhe canela e coloque em ramequim com água.",
+          "Asse a 190 °C até a polpa amaciar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use pera da estação.",
+        "reviewStatus": "pending",
+        "id": "receitas:61",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Palitos de cenoura com creme de feijão",
+        "category": "Lanche",
+        "minutes": 8,
+        "ingredients": [
+          "1 cenoura",
+          "⅓ xícara de feijão-branco cozido",
+          "1 colher de chá de limão"
+        ],
+        "steps": [
+          "Corte a cenoura em palitos.",
+          "Bata o feijão com limão e água suficiente para obter um creme.",
+          "Sirva como acompanhamento."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use a variedade local de limão.",
+        "reviewStatus": "pending",
+        "id": "receitas:62",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Pipoca de panela com orégano",
+        "category": "Lanche",
+        "minutes": 8,
+        "ingredients": [
+          "2 colheres de milho de pipoca",
+          "1 colher de chá de óleo",
+          "1 pitada de orégano"
+        ],
+        "steps": [
+          "Aqueça o milho com óleo em panela tampada.",
+          "Agite com cuidado até os estouros espaçarem.",
+          "Tempere com orégano."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:63",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Banana congelada com cacau",
+        "category": "Lanche",
+        "minutes": 5,
+        "ingredients": [
+          "1 banana congelada em rodelas",
+          "1 colher de chá de cacau",
+          "1 colher de leite"
+        ],
+        "steps": [
+          "Processe a banana com cacau e leite até atingir consistência cremosa.",
+          "Sirva imediatamente."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira bananas maduras da variedade local.",
+        "reviewStatus": "pending",
+        "id": "receitas:64",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Bolinha de amendoim e tâmara",
+        "category": "Lanche",
+        "minutes": 12,
+        "ingredients": [
+          "3 tâmaras sem caroço",
+          "2 colheres de amendoim torrado",
+          "1 colher de aveia"
+        ],
+        "steps": [
+          "Hidrate as tâmaras em água morna por 5 minutos e escorra.",
+          "Processe com amendoim e aveia.",
+          "Modele pequenas bolinhas."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "aveia, amendoim",
+        "swap": "Escolha flocos de aveia a granel com procedência identificada.",
+        "reviewStatus": "pending",
+        "id": "receitas:65",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Salada de frutas com maracujá",
+        "category": "Lanche",
+        "minutes": 8,
+        "ingredients": [
+          "½ banana",
+          "½ maçã",
+          "½ laranja",
+          "1 colher de polpa de maracujá"
+        ],
+        "steps": [
+          "Corte as frutas em pedaços semelhantes.",
+          "Misture delicadamente com a polpa de maracujá e sirva."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use pera da estação.",
+        "reviewStatus": "pending",
+        "id": "receitas:66",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Chips de batata-doce assada",
+        "category": "Lanche",
+        "minutes": 25,
+        "ingredients": [
+          "1 batata-doce pequena",
+          "1 colher de chá de azeite",
+          "1 pitada de páprica"
+        ],
+        "steps": [
+          "Fatie fino e seque com pano limpo.",
+          "Envolva em azeite e páprica.",
+          "Asse em camada única a 190 °C, virando até dourar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:67",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Pera com iogurte e nozes",
+        "category": "Lanche",
+        "minutes": 5,
+        "ingredients": [
+          "1 pera",
+          "2 colheres de iogurte",
+          "1 colher de nozes picadas"
+        ],
+        "steps": [
+          "Corte a pera ao meio e retire o miolo.",
+          "Distribua iogurte e nozes sobre as metades."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, nozes",
+        "swap": "Use sementes de girassol sem sal.",
+        "reviewStatus": "pending",
+        "id": "receitas:68",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Patê de ervilha com torradas",
+        "category": "Lanche",
+        "minutes": 8,
+        "ingredients": [
+          "½ xícara de ervilha cozida",
+          "1 colher de chá de azeite",
+          "1 fatia de pão"
+        ],
+        "steps": [
+          "Amasse a ervilha com azeite e algumas gotas de água.",
+          "Torre o pão em tirinhas e sirva junto."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "trigo",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:69",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Cocada macia de banana",
+        "category": "Lanche",
+        "minutes": 12,
+        "ingredients": [
+          "1 banana",
+          "2 colheres de coco ralado"
+        ],
+        "steps": [
+          "Amasse a banana e misture com o coco.",
+          "Leve a fogo baixo, mexendo até desgrudar do fundo.",
+          "Deixe amornar e sirva de colher."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use coco fresco ralado.",
+        "reviewStatus": "pending",
+        "id": "receitas:70",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Grão-de-bico crocante",
+        "category": "Lanche",
+        "minutes": 28,
+        "ingredients": [
+          "½ xícara de grão-de-bico cozido",
+          "1 colher de chá de óleo",
+          "1 pitada de cominho"
+        ],
+        "steps": [
+          "Seque bem os grãos e misture ao óleo e cominho.",
+          "Asse a 200 °C mexendo na metade, até a superfície ficar crocante."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:71",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Barquinha de pepino e atum",
+        "category": "Lanche",
+        "minutes": 7,
+        "ingredients": [
+          "½ pepino",
+          "⅓ lata de atum escorrido",
+          "1 colher de iogurte"
+        ],
+        "steps": [
+          "Divida o pepino no sentido do comprimento e retire parte das sementes.",
+          "Misture atum e iogurte e recheie as metades."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, peixe",
+        "swap": "Use coalhada natural sem açúcar.",
+        "reviewStatus": "pending",
+        "id": "receitas:72",
+        "budget": false,
+        "protein": true
+      },
+      {
+        "title": "Creme de manga com limão",
+        "category": "Lanche",
+        "minutes": 5,
+        "ingredients": [
+          "1 manga pequena",
+          "1 colher de chá de limão",
+          "2 colheres de iogurte"
+        ],
+        "steps": [
+          "Bata a polpa de manga gelada com iogurte.",
+          "Acrescente limão aos poucos e sirva em taça."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Use coalhada natural sem açúcar.",
+        "reviewStatus": "pending",
+        "id": "receitas:73",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Milho com ervas",
+        "category": "Lanche",
+        "minutes": 8,
+        "ingredients": [
+          "1 espiga de milho cozida",
+          "1 colher de chá de azeite",
+          "1 ramo de salsa"
+        ],
+        "steps": [
+          "Aqueça a espiga no vapor, pincele com azeite e salpique salsa picada."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:74",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Biscoitinho de banana e aveia",
+        "category": "Lanche",
+        "minutes": 22,
+        "ingredients": [
+          "1 banana madura",
+          "⅓ xícara de aveia",
+          "1 pitada de canela"
+        ],
+        "steps": [
+          "Misture a banana amassada com aveia e canela.",
+          "Forme discos finos e asse a 180 °C em papel próprio até dourar nas bordas."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "aveia",
+        "swap": "Prefira bananas maduras da variedade local.",
+        "reviewStatus": "pending",
+        "id": "receitas:75",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Gelado de melancia e hortelã",
+        "category": "Lanche",
+        "minutes": 5,
+        "ingredients": [
+          "1 xícara de melancia sem sementes",
+          "3 folhas de hortelã"
+        ],
+        "steps": [
+          "Bata a melancia com hortelã.",
+          "Distribua em formas de picolé e congele até firmar, por cerca de 4 horas."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:76",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Tostada de tomate e manjericão",
+        "category": "Lanche",
+        "minutes": 8,
+        "ingredients": [
+          "1 fatia de pão",
+          "½ tomate",
+          "3 folhas de manjericão",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Torre o pão.",
+          "Misture o tomate picado, azeite e manjericão rasgado.",
+          "Coloque sobre a fatia ao servir."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "trigo",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:77",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Ovo recheado com abacate",
+        "category": "Lanche",
+        "minutes": 15,
+        "ingredients": [
+          "1 ovo",
+          "1 colher de abacate",
+          "1 colher de chá de limão"
+        ],
+        "steps": [
+          "Cozinhe o ovo até firmar.",
+          "Corte ao meio e amasse a gema com abacate e limão.",
+          "Recheie as claras."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Use a variedade local de limão.",
+        "reviewStatus": "pending",
+        "id": "receitas:78",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Abóbora doce de panela",
+        "category": "Lanche",
+        "minutes": 20,
+        "ingredients": [
+          "1 xícara de abóbora",
+          "1 colher de coco ralado",
+          "1 cravo"
+        ],
+        "steps": [
+          "Cozinhe a abóbora em cubos com um pouco de água e o cravo.",
+          "Retire o cravo, amasse e misture com coco."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use coco fresco ralado.",
+        "reviewStatus": "pending",
+        "id": "receitas:79",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Coalhada com uva",
+        "category": "Lanche",
+        "minutes": 5,
+        "ingredients": [
+          "½ xícara de coalhada",
+          "½ xícara de uvas",
+          "1 colher de sementes de girassol"
+        ],
+        "steps": [
+          "Lave as uvas, corte ao meio e retire sementes.",
+          "Misture com a coalhada e salpique as sementes de girassol."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:80",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Banana com pasta de amendoim",
+        "category": "Lanche",
+        "minutes": 4,
+        "ingredients": [
+          "1 banana",
+          "1 colher de pasta de amendoim",
+          "1 pitada de canela"
+        ],
+        "steps": [
+          "Parta a banana ao meio, espalhe a pasta e polvilhe canela.",
+          "Sirva em pedaços pequenos."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "amendoim",
+        "swap": "Prefira bananas maduras da variedade local.",
+        "reviewStatus": "pending",
+        "id": "receitas:81",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Tirinhas de tapioca tostada",
+        "category": "Lanche",
+        "minutes": 12,
+        "ingredients": [
+          "3 colheres de goma hidratada",
+          "1 colher de queijo ralado",
+          "1 pitada de orégano"
+        ],
+        "steps": [
+          "Prepare um disco de tapioca, cubra com queijo e orégano e dobre.",
+          "Espere amornar, corte em tiras e doure na frigideira."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:82",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Pão de queijo de frigideira",
+        "category": "Lanche",
+        "minutes": 12,
+        "ingredients": [
+          "1 ovo",
+          "2 colheres de polvilho doce",
+          "2 colheres de queijo ralado",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Misture ovo, polvilho e queijo.",
+          "Despeje em frigideira untada, tampe e cozinhe dos dois lados até firmar por dentro."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, ovo",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:83",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Grãos de milho com limão",
+        "category": "Lanche",
+        "minutes": 5,
+        "ingredients": [
+          "½ xícara de milho cozido",
+          "½ tomate",
+          "1 colher de chá de limão",
+          "1 ramo de coentro"
+        ],
+        "steps": [
+          "Escorra o milho e misture com tomate em cubinhos.",
+          "Tempere com limão e coentro."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use a variedade local de limão.",
+        "reviewStatus": "pending",
+        "id": "receitas:84",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Rolinho de banana no pão",
+        "category": "Lanche",
+        "minutes": 8,
+        "ingredients": [
+          "1 fatia de pão macio",
+          "½ banana",
+          "1 pitada de canela"
+        ],
+        "steps": [
+          "Achate a fatia com rolo, coloque a banana no centro e enrole.",
+          "Toste na frigideira pela emenda, virando.",
+          "Polvilhe canela."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "trigo",
+        "swap": "Prefira bananas maduras da variedade local.",
+        "reviewStatus": "pending",
+        "id": "receitas:85",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Iogurte de morango batido",
+        "category": "Lanche",
+        "minutes": 5,
+        "ingredients": [
+          "½ xícara de morangos",
+          "1 pote de iogurte natural",
+          "1 colher de aveia"
+        ],
+        "steps": [
+          "Retire os cabinhos e bata metade dos morangos com o iogurte.",
+          "Acrescente os demais em pedaços e finalize com aveia."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, aveia",
+        "swap": "Use coalhada natural sem açúcar.",
+        "reviewStatus": "pending",
+        "id": "receitas:86",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Palitos de polenta",
+        "category": "Lanche",
+        "minutes": 23,
+        "ingredients": [
+          "½ xícara de polenta firme cozida",
+          "1 colher de chá de azeite",
+          "1 pitada de alecrim"
+        ],
+        "steps": [
+          "Corte a polenta fria em bastões.",
+          "Pincele com azeite e alecrim.",
+          "Asse a 210 °C até dourar, virando na metade."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:87",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Muffin salgado de cenoura",
+        "category": "Lanche",
+        "minutes": 23,
+        "ingredients": [
+          "1 ovo",
+          "½ cenoura ralada",
+          "2 colheres de aveia",
+          "1 colher de queijo ralado",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Bata o ovo e misture os demais ingredientes, reservando óleo para untar.",
+          "Divida em duas forminhas e asse a 180 °C até o centro firmar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, ovo, aveia",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:88",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Abacaxi com raspas de laranja",
+        "category": "Lanche",
+        "minutes": 6,
+        "ingredients": [
+          "2 rodelas de abacaxi",
+          "½ laranja",
+          "2 folhas de hortelã"
+        ],
+        "steps": [
+          "Rale apenas a superfície colorida da casca lavada da laranja.",
+          "Misture raspas e suco com o abacaxi em cubos.",
+          "Acrescente hortelã."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:89",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Torrada de ricota e goiaba",
+        "category": "Lanche",
+        "minutes": 6,
+        "ingredients": [
+          "1 fatia de pão",
+          "2 colheres de ricota",
+          "½ goiaba madura"
+        ],
+        "steps": [
+          "Torre o pão, espalhe a ricota amassada e cubra com lâminas de goiaba."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, trigo",
+        "swap": "Amasse um pedaço de queijo branco disponível.",
+        "reviewStatus": "pending",
+        "id": "receitas:90",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Sopa de abóbora e gengibre",
+        "category": "Jantar",
+        "minutes": 25,
+        "ingredients": [
+          "1½ xícara de abóbora",
+          "1 fatia fina de gengibre",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue cebola e gengibre, junte abóbora e água até cobrir.",
+          "Cozinhe até amaciar e amasse ou bata após amornar.",
+          "Volte ao fogo para aquecer."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:91",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Panqueca de frango",
+        "category": "Jantar",
+        "minutes": 18,
+        "ingredients": [
+          "1 ovo",
+          "2 colheres de farinha de trigo",
+          "¼ xícara de leite",
+          "⅓ xícara de frango desfiado cozido",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Bata ovo, farinha e leite.",
+          "Faça discos finos na frigideira untada e vire.",
+          "Recheie com o frango bem aquecido e enrole."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, ovo, trigo",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:92",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Caldo de feijão com couve",
+        "category": "Jantar",
+        "minutes": 14,
+        "ingredients": [
+          "¾ xícara de feijão cozido com caldo",
+          "1 folha de couve",
+          "1 dente de alho",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Amasse o feijão.",
+          "Doure o alho no óleo, junte o feijão e ajuste a textura com água.",
+          "Acrescente couve em tiras e deixe ferver."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use cebola picada no refogado.",
+        "reviewStatus": "pending",
+        "id": "receitas:93",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Batata gratinada com brócolis",
+        "category": "Jantar",
+        "minutes": 27,
+        "ingredients": [
+          "1 batata",
+          "½ xícara de brócolis",
+          "1 fatia de queijo",
+          "2 colheres de leite"
+        ],
+        "steps": [
+          "Cozinhe a batata fatiada e o brócolis até amaciarem.",
+          "Arrume numa forma pequena com o leite, cubra com queijo e gratine no forno."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:94",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Salada de macarrão com frango",
+        "category": "Jantar",
+        "minutes": 18,
+        "ingredients": [
+          "60 g de macarrão curto",
+          "⅓ xícara de frango cozido desfiado",
+          "½ cenoura",
+          "1 colher de iogurte"
+        ],
+        "steps": [
+          "Cozinhe e escorra a massa.",
+          "Misture com o frango, cenoura ralada e iogurte.",
+          "Sirva em seguida."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, trigo",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:95",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Moqueca de banana-da-terra",
+        "category": "Jantar",
+        "minutes": 25,
+        "ingredients": [
+          "1 banana-da-terra madura",
+          "1 tomate",
+          "¼ pimentão",
+          "¼ xícara de leite de coco"
+        ],
+        "steps": [
+          "Faça camadas de tomate, pimentão e banana em rodelas.",
+          "Adicione leite de coco e um pouco de água.",
+          "Cozinhe tampado até amaciar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Prefira bananas maduras da variedade local.",
+        "reviewStatus": "pending",
+        "id": "receitas:96",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Ovos no molho de tomate",
+        "category": "Jantar",
+        "minutes": 22,
+        "ingredients": [
+          "2 ovos",
+          "2 tomates",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue cebola e tomate picado até formar molho.",
+          "Abra duas cavidades e acrescente os ovos.",
+          "Tampe e cozinhe até claras e gemas firmarem."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:97",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Creme de ervilha com hortelã",
+        "category": "Jantar",
+        "minutes": 15,
+        "ingredients": [
+          "¾ xícara de ervilha cozida",
+          "¼ cebola",
+          "3 folhas de hortelã",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Refogue a cebola, junte a ervilha com água até cobrir e aqueça.",
+          "Amasse ou bata depois de amornar.",
+          "Acrescente hortelã ao servir."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:98",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Arroz de sardinha e pimentão",
+        "category": "Jantar",
+        "minutes": 14,
+        "ingredients": [
+          "½ xícara de arroz cozido",
+          "½ lata de sardinha",
+          "¼ pimentão",
+          "½ tomate"
+        ],
+        "steps": [
+          "Cozinhe o pimentão e o tomate em cubos com um pouco de água.",
+          "Acrescente arroz e sardinha, envolvendo com cuidado até aquecer."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:99",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Crepe de abobrinha e queijo",
+        "category": "Jantar",
+        "minutes": 15,
+        "ingredients": [
+          "½ abobrinha",
+          "1 ovo",
+          "2 colheres de farinha de trigo",
+          "1 fatia de queijo",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Rale e esprema a abobrinha.",
+          "Incorpore ovo e farinha.",
+          "Espalhe em frigideira untada, cozinhe e vire.",
+          "Recheie com queijo e dobre."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, ovo, trigo",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:100",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Sopa de legumes com músculo",
+        "category": "Jantar",
+        "minutes": 65,
+        "ingredients": [
+          "100 g de músculo em cubos pequenos",
+          "1 batata",
+          "½ cenoura",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Doure carne e cebola.",
+          "Cubra com água e cozinhe lentamente, completando água até ficar macia.",
+          "Junte os legumes em cubos e cozinhe até amaciar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:101",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Feijão-fradinho com atum e pepino",
+        "category": "Jantar",
+        "minutes": 8,
+        "ingredients": [
+          "½ xícara de feijão-fradinho cozido",
+          "½ lata de atum",
+          "½ pepino",
+          "1 colher de chá de limão"
+        ],
+        "steps": [
+          "Escorra feijão e atum.",
+          "Corte o pepino em cubos e misture os ingredientes com limão."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe",
+        "swap": "Use a variedade local de limão.",
+        "reviewStatus": "pending",
+        "id": "receitas:102",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Frango com batata-doce de assadeira",
+        "category": "Jantar",
+        "minutes": 35,
+        "ingredients": [
+          "120 g de peito de frango em cubos",
+          "1 batata-doce pequena",
+          "1 colher de chá de azeite",
+          "1 pitada de alecrim"
+        ],
+        "steps": [
+          "Corte a batata em cubos pequenos.",
+          "Distribua com frango e azeite na assadeira e polvilhe alecrim.",
+          "Asse a 200 °C até ambos cozinharem por completo."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:103",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Berinjela assada com queijo",
+        "category": "Jantar",
+        "minutes": 28,
+        "ingredients": [
+          "1 berinjela pequena",
+          "1 tomate",
+          "2 fatias de queijo",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Corte a berinjela em discos e asse com azeite a 200 °C por 15 minutos.",
+          "Cubra com tomate e queijo e asse até a polpa amaciar e o queijo derreter."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:104",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Canja com arroz e cenoura",
+        "category": "Jantar",
+        "minutes": 22,
+        "ingredients": [
+          "⅓ xícara de frango cozido desfiado",
+          "⅓ xícara de arroz cozido",
+          "½ cenoura",
+          "¼ cebola"
+        ],
+        "steps": [
+          "Cozinhe cenoura em cubinhos e cebola em duas xícaras de água.",
+          "Quando macias, junte frango e arroz e ferva até incorporar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use sobrecoxa desossada cozida e desfiada.",
+        "reviewStatus": "pending",
+        "id": "receitas:105",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Couve recheada com lentilha",
+        "category": "Jantar",
+        "minutes": 20,
+        "ingredients": [
+          "2 folhas de couve",
+          "½ xícara de lentilha cozida",
+          "⅓ xícara de arroz cozido",
+          "1 tomate"
+        ],
+        "steps": [
+          "Escalde as folhas até ficarem flexíveis.",
+          "Recheie com arroz e lentilha, enrole e cozinhe tampado sobre o tomate picado com um pouco de água."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:106",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Purê de abóbora com carne",
+        "category": "Jantar",
+        "minutes": 25,
+        "ingredients": [
+          "1 xícara de abóbora",
+          "100 g de carne moída",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Cozinhe a abóbora em cubos e amasse.",
+          "Refogue cebola e carne até dourar e cozinhar por completo.",
+          "Distribua sobre o purê."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:107",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Mandioca com sardinha acebolada",
+        "category": "Jantar",
+        "minutes": 12,
+        "ingredients": [
+          "¾ xícara de macaxeira de mesa cozida",
+          "½ lata de sardinha",
+          "½ cebola",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Retire a fibra central da macaxeira e aqueça.",
+          "Refogue a cebola em meias-luas, junte a sardinha e aqueça.",
+          "Sirva sobre a macaxeira."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:108",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Pimentão recheado de arroz e feijão",
+        "category": "Jantar",
+        "minutes": 30,
+        "ingredients": [
+          "1 pimentão",
+          "⅓ xícara de arroz cozido",
+          "⅓ xícara de feijão cozido",
+          "1 colher de queijo ralado"
+        ],
+        "steps": [
+          "Corte o pimentão ao meio, retirando sementes.",
+          "Recheie com arroz e feijão, cubra com queijo e asse a 190 °C até amaciar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Prefira o queijo regional de melhor preço.",
+        "reviewStatus": "pending",
+        "id": "receitas:109",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Sopa de tomate e feijão-branco",
+        "category": "Jantar",
+        "minutes": 20,
+        "ingredients": [
+          "2 tomates",
+          "½ xícara de feijão-branco cozido",
+          "1 dente de alho",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Doure o alho e cozinhe os tomates picados com água até desmanchar.",
+          "Junte o feijão, amasse parte dos grãos e ferva."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:110",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Peixe no papel com cenoura",
+        "category": "Jantar",
+        "minutes": 25,
+        "ingredients": [
+          "1 filé de peixe de 120 g",
+          "½ cenoura ralada",
+          "¼ cebola",
+          "½ limão"
+        ],
+        "steps": [
+          "Acomode peixe e legumes em papel próprio para forno.",
+          "Regue com limão e feche o embrulho deixando espaço para vapor.",
+          "Asse a 200 °C até o centro do peixe cozinhar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "peixe",
+        "swap": "Use a variedade local de limão.",
+        "reviewStatus": "pending",
+        "id": "receitas:111",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Salada de batata-doce e grão-de-bico",
+        "category": "Jantar",
+        "minutes": 20,
+        "ingredients": [
+          "1 batata-doce pequena",
+          "½ xícara de grão-de-bico cozido",
+          "1 ramo de salsa",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Cozinhe a batata em cubos e escorra.",
+          "Misture morna com grão-de-bico, salsa e azeite."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:112",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Cuscuz de legumes na panela",
+        "category": "Jantar",
+        "minutes": 15,
+        "ingredients": [
+          "½ xícara de cuscuz cozido",
+          "¼ xícara de milho",
+          "½ cenoura ralada",
+          "¼ pimentão",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue os legumes picados até amaciar.",
+          "Acrescente o cuscuz esfarelado e um pouco de água.",
+          "Misture e aqueça."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:113",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Repolho refogado com carne suína",
+        "category": "Jantar",
+        "minutes": 22,
+        "ingredients": [
+          "120 g de lombo em tiras",
+          "1 xícara de repolho",
+          "¼ cebola",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Doure a carne em frigideira com óleo.",
+          "Junte cebola e um pouco de água e cozinhe por completo.",
+          "Acrescente o repolho e mexa até murchar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:114",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Frittata de batata e cebola",
+        "category": "Jantar",
+        "minutes": 23,
+        "ingredients": [
+          "1 batata pequena",
+          "2 ovos",
+          "¼ cebola",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Cozinhe a batata em fatias finas.",
+          "Doure a cebola no azeite, acomode a batata e despeje os ovos batidos.",
+          "Tampe em fogo baixo até o centro firmar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:115",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Gratinado de couve-flor e grão-de-bico",
+        "category": "Jantar",
+        "minutes": 25,
+        "ingredients": [
+          "1 xícara de couve-flor",
+          "⅓ xícara de grão-de-bico cozido",
+          "2 colheres de ricota",
+          "2 colheres de leite"
+        ],
+        "steps": [
+          "Cozinhe a couve-flor no vapor.",
+          "Misture ricota e leite até formar creme.",
+          "Arrume em refratário com grão-de-bico e gratine até aquecer."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite",
+        "swap": "Amasse um pedaço de queijo branco disponível.",
+        "reviewStatus": "pending",
+        "id": "receitas:116",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Quibebe com ovo cozido",
+        "category": "Jantar",
+        "minutes": 23,
+        "ingredients": [
+          "1 xícara de abóbora",
+          "¼ cebola",
+          "1 ovo",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Refogue cebola e abóbora em cubos, adicione pouca água e cozinhe até quase desmanchar.",
+          "Cozinhe o ovo até a gema firmar, descasque e sirva sobre o quibebe."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "ovo",
+        "swap": "Compare o preço por quilo e aproveite ingredientes já disponíveis em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:117",
+        "budget": true,
+        "protein": true
+      },
+      {
+        "title": "Macarrão com creme de ervilha",
+        "category": "Jantar",
+        "minutes": 18,
+        "ingredients": [
+          "70 g de massa",
+          "½ xícara de ervilha cozida",
+          "1 colher de queijo ralado",
+          "1 colher de chá de azeite"
+        ],
+        "steps": [
+          "Cozinhe a massa e reserve um pouco da água.",
+          "Bata a ervilha com azeite e a água reservada até formar molho.",
+          "Envolva a massa e polvilhe queijo."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, trigo",
+        "swap": "Use óleo vegetal que já tenha em casa.",
+        "reviewStatus": "pending",
+        "id": "receitas:118",
+        "budget": false,
+        "protein": false
+      },
+      {
+        "title": "Lentilha ensopada com batata",
+        "category": "Jantar",
+        "minutes": 22,
+        "ingredients": [
+          "½ xícara de lentilha cozida",
+          "1 batata pequena",
+          "½ tomate",
+          "¼ cebola"
+        ],
+        "steps": [
+          "Cozinhe batata em cubos com cebola, tomate e água suficiente para cobrir.",
+          "Quando macia, junte lentilha e ferva para encorpar."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "Confira os rótulos dos ingredientes e possíveis traços.",
+        "swap": "Use tomate maduro adquirido na feira.",
+        "reviewStatus": "pending",
+        "id": "receitas:119",
+        "budget": true,
+        "protein": false
+      },
+      {
+        "title": "Torta rápida de abobrinha e aveia",
+        "category": "Jantar",
+        "minutes": 25,
+        "ingredients": [
+          "½ abobrinha",
+          "1 ovo",
+          "3 colheres de aveia",
+          "2 colheres de leite",
+          "1 colher de chá de óleo"
+        ],
+        "steps": [
+          "Rale a abobrinha e esprema.",
+          "Misture com ovo, aveia e leite.",
+          "Espalhe numa forma pequena untada e asse a 180 °C até dourar e firmar no centro."
+        ],
+        "body": "Rende uma porção culinária. Ajuste as quantidades ao número de pessoas.",
+        "allergens": "leite, ovo, aveia",
+        "swap": "Escolha flocos de aveia a granel com procedência identificada.",
+        "reviewStatus": "pending",
+        "id": "receitas:120",
+        "budget": true,
+        "protein": true
+      }
+    ]
+  },
+  "guia": {
+    "title": "Guia definitivo",
+    "items": [
+      {
+        "title": "De volta às origens",
+        "category": "Capítulo 1",
+        "body": "Uma espiga de milho, um pacote de flocão e um salgadinho de milho têm o mesmo ingrediente de origem, mas chegam à mesa por caminhos diferentes. Observe ingredientes e modos de preparo antes de escolher.",
+        "steps": [
+          "Compare o rótulo de dois produtos que você costuma comprar.",
+          "Escolha um alimento fresco ou minimamente processado para a próxima refeição."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "guia:1"
+      },
+      {
+        "title": "O combustível do corpo",
+        "category": "Capítulo 2",
+        "body": "O arroz oferece carboidratos. O feijão reúne fibras e proteínas. Folhas e legumes acrescentam texturas e diferentes micronutrientes. Uma refeição pode combinar esses grupos de muitas formas.",
+        "steps": [
+          "Monte um prato com um cereal ou tubérculo, uma leguminosa e uma verdura.",
+          "Compare com as combinações tradicionais da sua família."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "guia:2"
+      },
+      {
+        "title": "Energia e disposição",
+        "category": "Capítulo 3",
+        "body": "Uma manhã corrida pede decisões simples. Ter comida disponível e algum tempo reservado para comer ajuda a evitar que toda refeição dependa de improviso.",
+        "steps": [
+          "Identifique uma refeição que costuma atrasar.",
+          "Separe um alimento que possa ser preparado na véspera."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "guia:3"
+      },
+      {
+        "title": "Alimentação e desempenho físico",
+        "category": "Capítulo 4",
+        "body": "O corpo utiliza energia durante o movimento e precisa de alimentação e descanso ao longo da rotina. O horário e o tamanho de uma refeição também dependem da tolerância de cada pessoa.",
+        "steps": [
+          "Observe quais refeições já fazem parte dos dias em que você se movimenta.",
+          "Escolha um prato familiar para depois de uma atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "guia:4"
+      },
+      {
+        "title": "Saúde hormonal masculina",
+        "category": "Capítulo 5",
+        "body": "A testosterona participa de processos como manutenção de massa muscular e função reprodutiva. Sintomas isolados ou uma fotografia não permitem avaliar sua concentração. Dúvidas persistentes precisam de avaliação profissional.",
+        "steps": [
+          "Anote dúvidas que deseja discutir em consulta.",
+          "Desconfie de promessas de aumento hormonal associadas a ingredientes isolados."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "guia:5"
+      },
+      {
+        "title": "Alimentação econômica",
+        "category": "Capítulo 6",
+        "body": "Antes de sair para a feira, observe os alimentos que precisam ser consumidos primeiro. O preço por quilo e a quantidade de partes aproveitáveis ajudam a comparar alternativas.",
+        "steps": [
+          "Escolha duas preparações que aproveitem o mesmo ingrediente.",
+          "Anote uma substituição de preço parecido para cada hortaliça da lista."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "guia:6"
+      },
+      {
+        "title": "Sono e recuperação",
+        "category": "Capítulo 7",
+        "body": "Horários e ambiente influenciam a oportunidade de descansar. Uma pequena mudança na organização do jantar pode liberar parte do fim da noite para um ritual de desaceleração.",
+        "steps": [
+          "Escolha um preparo curto para uma noite corrida.",
+          "Reserve alguns minutos para organizar o início do dia seguinte."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "guia:7"
+      },
+      {
+        "title": "Preparação para os 30 dias",
+        "category": "Capítulo 8",
+        "body": "A jornada apresenta quatro sugestões culinárias por dia. Você pode trocar refeições, adaptar tarefas e retomar um dia interrompido. Use as receitas como ponto de partida para cozinhar com o que há em casa.",
+        "steps": [
+          "Abra o primeiro dia e confira os ingredientes.",
+          "Escolha uma única prática para experimentar amanhã."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "guia:8"
+      }
+    ]
+  },
+  "jornada": {
+    "title": "Jornada de 30 dias",
+    "items": [
+      {
+        "title": "Dia 1 · Organizando sua alimentação",
+        "category": "De volta às origens",
+        "body": "Abra a geladeira e identifique qual alimento precisa ser usado primeiro. Planejar a partir dele reduz idas extras ao mercado.",
+        "challenge": "Escolha a próxima refeição usando dois ingredientes que já tem.",
+        "meals": [
+          "Mingau de banana e canela",
+          "Arroz com feijão e abóbora dourada",
+          "Maçã assada com canela",
+          "Sopa de abóbora e gengibre"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:1"
+      },
+      {
+        "title": "Dia 2 · Conhecendo os alimentos naturais",
+        "category": "De volta às origens",
+        "body": "Observe um ingrediente em diferentes formas, como milho em espiga, flocão e milho cozido. Compare o que você pode fazer com cada um.",
+        "challenge": "Prepare um ingrediente de uma forma diferente da habitual.",
+        "meals": [
+          "Cuscuz com ovo mexido",
+          "Frango ensopado com quiabo",
+          "Palitos de cenoura com creme de feijão",
+          "Panqueca de frango"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:2"
+      },
+      {
+        "title": "Dia 3 · Construindo refeições equilibradas",
+        "category": "De volta às origens",
+        "body": "Combine uma base, uma leguminosa ou outra fonte de proteína e um vegetal. As tradições locais oferecem muitas combinações acessíveis.",
+        "challenge": "Descreva a combinação de um prato que você gosta.",
+        "meals": [
+          "Tapioca de queijo e tomate",
+          "Lentilha com cenoura e arroz",
+          "Pipoca de panela com orégano",
+          "Caldo de feijão com couve"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:3"
+      },
+      {
+        "title": "Dia 4 · Aprendendo a se hidratar",
+        "category": "De volta às origens",
+        "body": "Pense nos momentos em que costuma ter acesso à água durante os deslocamentos. Um copo ou garrafa em lugar visível pode facilitar essa rotina.",
+        "challenge": "Escolha um ponto de acesso à água no seu dia.",
+        "meals": [
+          "Omelete de couve",
+          "Filé de peixe com batatas ao forno",
+          "Banana congelada com cacau",
+          "Batata gratinada com brócolis"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:4"
+      },
+      {
+        "title": "Dia 5 · Reduzindo ultraprocessados",
+        "category": "De volta às origens",
+        "body": "Escolha um produto de consumo frequente e leia seus ingredientes. Procure uma preparação caseira viável para uma ocasião da semana.",
+        "challenge": "Teste um lanche simples feito em casa.",
+        "meals": [
+          "Iogurte de mamão e linhaça",
+          "Carne moída com chuchu",
+          "Bolinha de amendoim e tâmara",
+          "Salada de macarrão com frango"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:5"
+      },
+      {
+        "title": "Dia 6 · Planejando suas compras",
+        "category": "De volta às origens",
+        "body": "Agrupe itens por setor do mercado e confira o estoque. Compre quantidades compatíveis com os próximos preparos.",
+        "challenge": "Monte uma lista para duas refeições.",
+        "meals": [
+          "Panqueca de maçã",
+          "Macarrão com sardinha e salsa",
+          "Salada de frutas com maracujá",
+          "Moqueca de banana-da-terra"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:6"
+      },
+      {
+        "title": "Dia 7 · Revisando a primeira semana",
+        "category": "De volta às origens",
+        "body": "Relembre a refeição mais fácil de organizar e o que a tornou possível. Use essa informação na próxima semana.",
+        "challenge": "Repita uma decisão que funcionou.",
+        "meals": [
+          "Batata-doce com ricota e cebolinha",
+          "Baião de feijão-fradinho",
+          "Chips de batata-doce assada",
+          "Ovos no molho de tomate"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:7"
+      },
+      {
+        "title": "Dia 8 · Alimentação para uma rotina ativa",
+        "category": "Combustível natural",
+        "body": "Nas jornadas fora de casa, identifique onde será possível comer e conservar preparações que precisam de refrigeração.",
+        "challenge": "Planeje a pausa de uma refeição fora de casa.",
+        "meals": [
+          "Pão com pasta de grão-de-bico",
+          "Abobrinha recheada de ricota",
+          "Pera com iogurte e nozes",
+          "Creme de ervilha com hortelã"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:8"
+      },
+      {
+        "title": "Dia 9 · Conhecendo os carboidratos",
+        "category": "Combustível natural",
+        "body": "Cereais, raízes e tubérculos aparecem em diferentes tradições culinárias. Experimente variar a base de um prato.",
+        "challenge": "Troque uma base de arroz por cuscuz, batata ou macaxeira.",
+        "meals": [
+          "Crepioca de espinafre",
+          "Picadinho de patinho com vagem",
+          "Patê de ervilha com torradas",
+          "Arroz de sardinha e pimentão"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:9"
+      },
+      {
+        "title": "Dia 10 · A importância das proteínas",
+        "category": "Combustível natural",
+        "body": "Ovos, feijões, carnes e outros alimentos fornecem proteínas. O custo e o tempo disponível também participam da escolha.",
+        "challenge": "Compare dois ingredientes proteicos da sua lista.",
+        "meals": [
+          "Aveia amanhecida com manga",
+          "Salada morna de batata e atum",
+          "Cocada macia de banana",
+          "Crepe de abobrinha e queijo"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:10"
+      },
+      {
+        "title": "Dia 11 · Gorduras e saúde",
+        "category": "Combustível natural",
+        "body": "Óleos participam de refogados e temperos. Uma colher de medida ajuda a reproduzir preparações e ajustar a quantidade ao gosto.",
+        "challenge": "Meça o óleo usado em uma receita para conhecer sua preparação.",
+        "meals": [
+          "Polenta cremosa com queijo",
+          "Feijão-preto com couve e laranja",
+          "Grão-de-bico crocante",
+          "Sopa de legumes com músculo"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:11"
+      },
+      {
+        "title": "Dia 12 · Fibras e variedade alimentar",
+        "category": "Combustível natural",
+        "body": "A textura de grãos, frutas e verduras muda com o corte e o cozimento. Variar esses preparos amplia as maneiras de incluí-los.",
+        "challenge": "Experimente um vegetal em um corte novo.",
+        "meals": [
+          "Cuscuz doce de coco",
+          "Escondidinho de frango e macaxeira",
+          "Barquinha de pepino e atum",
+          "Feijão-fradinho com atum e pepino"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:12"
+      },
+      {
+        "title": "Dia 13 · Praticidade na cozinha",
+        "category": "Combustível natural",
+        "body": "Um preparo base pode render dois pratos. Reserve uma parte antes de misturar o molho e armazene-a adequadamente.",
+        "challenge": "Liste dois usos culinários de um mesmo ingrediente.",
+        "meals": [
+          "Pão dourado com ovo e cheiro-verde",
+          "Cuscuz marroquino com grão-de-bico",
+          "Creme de manga com limão",
+          "Frango com batata-doce de assadeira"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:13"
+      },
+      {
+        "title": "Dia 14 · Revisão de hábitos",
+        "category": "Combustível natural",
+        "body": "Compare a lista prevista com o que realmente foi usado. Ajustes pequenos ajudam a planejar a quantidade da próxima compra.",
+        "challenge": "Retire uma sobra recorrente da próxima lista.",
+        "meals": [
+          "Vitamina de abacate e cacau",
+          "Polenta com ragu de lentilha",
+          "Milho com ervas",
+          "Berinjela assada com queijo"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:14"
+      },
+      {
+        "title": "Dia 15 · Movimento e alimentação",
+        "category": "Força ancestral",
+        "body": "Uma caminhada curta pode fazer parte de um deslocamento habitual. Adapte o movimento ao seu dia e às suas condições.",
+        "challenge": "Identifique um trajeto que permita uma pausa ou movimento confortável.",
+        "meals": [
+          "Aipim com ovos e coentro",
+          "Frango com abacaxi na chapa",
+          "Biscoitinho de banana e aveia",
+          "Canja com arroz e cenoura"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:15"
+      },
+      {
+        "title": "Dia 16 · Refeições relacionadas ao treino",
+        "category": "Força ancestral",
+        "body": "Refeições conhecidas são mais previsíveis em dias de atividade. Evite experimentar vários ingredientes novos antes de um compromisso.",
+        "challenge": "Escolha uma refeição familiar para um dia ativo.",
+        "meals": [
+          "Sanduíche frio de cenoura e queijo",
+          "Arroz de forno com ervilha",
+          "Gelado de melancia e hortelã",
+          "Couve recheada com lentilha"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:16"
+      },
+      {
+        "title": "Dia 17 · Recuperação muscular",
+        "category": "Força ancestral",
+        "body": "Organize tempo para descansar e para fazer refeições regulares após atividades. Alimentos comuns podem compor essa rotina.",
+        "challenge": "Separe os ingredientes de uma refeição para depois da atividade.",
+        "meals": [
+          "Iogurte com abacaxi grelhado",
+          "Hambúrguer de feijão e aveia",
+          "Tostada de tomate e manjericão",
+          "Purê de abóbora com carne"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:17"
+      },
+      {
+        "title": "Dia 18 · Organização dos horários",
+        "category": "Força ancestral",
+        "body": "Um compromisso fixo funciona como referência para planejar refeições. Pense no intervalo de tempo que realmente terá para cozinhar.",
+        "challenge": "Anote quando começará o preparo de amanhã.",
+        "meals": [
+          "Banana-da-terra na frigideira",
+          "Peixe ao molho de coco",
+          "Ovo recheado com abacate",
+          "Mandioca com sardinha acebolada"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:18"
+      },
+      {
+        "title": "Dia 19 · Conhecendo vitaminas e minerais",
+        "category": "Força ancestral",
+        "body": "As fontes alimentares variam entre frutas, folhas, leguminosas e alimentos de origem animal. Nenhuma cor identifica sozinha todos os nutrientes de um prato.",
+        "challenge": "Inclua na lista uma fruta ou verdura diferente.",
+        "meals": [
+          "Bolo de caneca de cacau",
+          "Frango com repolho e gergelim",
+          "Abóbora doce de panela",
+          "Pimentão recheado de arroz e feijão"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:19"
+      },
+      {
+        "title": "Dia 20 · Descanso e qualidade do sono",
+        "category": "Força ancestral",
+        "body": "Pergunte qual tarefa da noite pode ser antecipada. Arrumar a cozinha ou separar o café da manhã antes pode tornar o fim do dia mais tranquilo.",
+        "challenge": "Antecipe uma tarefa pequena da noite.",
+        "meals": [
+          "Torrada de sardinha e limão",
+          "Grão-de-bico com espinafre",
+          "Coalhada com uva",
+          "Sopa de tomate e feijão-branco"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:20"
+      },
+      {
+        "title": "Dia 21 · Revisão da evolução",
+        "category": "Força ancestral",
+        "body": "Retome as três semanas e observe práticas possíveis de repetir mesmo em dias cheios. O registro pode ser simples.",
+        "challenge": "Escolha um hábito para manter na semana seguinte.",
+        "meals": [
+          "Papa de milho com coco",
+          "Omelete de forno com legumes",
+          "Banana com pasta de amendoim",
+          "Peixe no papel com cenoura"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:21"
+      },
+      {
+        "title": "Dia 22 · Alimentação e saúde masculina",
+        "category": "Vitalidade selvagem",
+        "body": "Hábitos alimentares fazem parte de um contexto que inclui sono, movimento e atendimento quando necessário. Um alimento isolado não resolve questões de saúde.",
+        "challenge": "Selecione um recurso confiável para uma dúvida sobre hábitos.",
+        "meals": [
+          "Ovos assados no tomate",
+          "Arroz integral com carne e milho",
+          "Tirinhas de tapioca tostada",
+          "Salada de batata-doce e grão-de-bico"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:22"
+      },
+      {
+        "title": "Dia 23 · Nutrientes e função hormonal normal",
+        "category": "Vitalidade selvagem",
+        "body": "Obter nutrientes pela alimentação e tratar uma deficiência são situações diferentes. Suplementação e sintomas persistentes merecem conversa individual com profissional habilitado.",
+        "challenge": "Anote uma pergunta que faria em consulta.",
+        "meals": [
+          "Cuscuz com frango e pimentão",
+          "Abóbora assada com feijão-branco",
+          "Pão de queijo de frigideira",
+          "Cuscuz de legumes na panela"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:23"
+      },
+      {
+        "title": "Dia 24 · Ingredientes naturais e suas evidências",
+        "category": "Vitalidade selvagem",
+        "body": "O nome de um ingrediente pode aparecer ao lado de alegações muito diferentes. Verifique quem informa, a população estudada e o tipo de produto analisado.",
+        "challenge": "Compare o rótulo de um ingrediente com a maneira como ele é anunciado.",
+        "meals": [
+          "Pudim de chia e goiaba",
+          "Filé suíno com maçã",
+          "Grãos de milho com limão",
+          "Repolho refogado com carne suína"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:24"
+      },
+      {
+        "title": "Dia 25 · Bebidas e receitas práticas",
+        "category": "Vitalidade selvagem",
+        "body": "Frutas maduras oferecem sabor e aroma. Antes de comprar bebidas prontas, veja o que pode ser preparado com os ingredientes que já tem.",
+        "challenge": "Prepare uma bebida caseira ou água aromatizada.",
+        "meals": [
+          "Pão com feijão-branco e ervas",
+          "Macarrão com brócolis e alho",
+          "Rolinho de banana no pão",
+          "Frittata de batata e cebola"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:25"
+      },
+      {
+        "title": "Dia 26 · Equilíbrio e consistência",
+        "category": "Vitalidade selvagem",
+        "body": "Uma rotina viável admite imprevistos. Separe uma refeição curta que consiga preparar mesmo se o planejamento mudar.",
+        "challenge": "Escolha uma receita de até quinze minutos.",
+        "meals": [
+          "Panquequinha de milho verde",
+          "Berinjela com carne e tomate",
+          "Iogurte de morango batido",
+          "Gratinado de couve-flor e grão-de-bico"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:26"
+      },
+      {
+        "title": "Dia 27 · Estratégias para evitar desperdício",
+        "category": "Vitalidade selvagem",
+        "body": "Ajuste o corte dos alimentos para aproveitar partes comestíveis em bom estado. Não reaproveite partes deterioradas.",
+        "challenge": "Planeje o uso de talos comestíveis de uma hortaliça.",
+        "meals": [
+          "Batata com ovo pochê firme",
+          "Salada de lentilha com ovo",
+          "Palitos de polenta",
+          "Quibebe com ovo cozido"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:27"
+      },
+      {
+        "title": "Dia 28 · Revisão geral da jornada",
+        "category": "Vitalidade selvagem",
+        "body": "Veja quais preparos você teria vontade de repetir e quais precisam de adaptação. O gosto da família faz parte do planejamento.",
+        "challenge": "Selecione três pratos para repetir.",
+        "meals": [
+          "Tigela de melão e amendoim",
+          "Frango ao molho de cenoura",
+          "Muffin salgado de cenoura",
+          "Macarrão com creme de ervilha"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:28"
+      },
+      {
+        "title": "Dia 29 · Construindo uma rotina sustentável",
+        "category": "Instinto permanente",
+        "body": "Monte um pequeno repertório de preparos para o seu orçamento. Deixe espaço para trocar vegetais conforme a oferta da semana.",
+        "challenge": "Escreva uma lista curta de compras recorrentes.",
+        "meals": [
+          "Tapioca de cogumelos",
+          "Mexido de arroz com ovos e couve",
+          "Abacaxi com raspas de laranja",
+          "Lentilha ensopada com batata"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:29"
+      },
+      {
+        "title": "Dia 30 · Conclusão e próximos passos",
+        "category": "Instinto permanente",
+        "body": "Escolha um hábito para continuar e um ponto em que gostaria de ganhar autonomia. Retorne aos capítulos e receitas sempre que precisar.",
+        "challenge": "Planeje a primeira refeição da próxima semana.",
+        "meals": [
+          "Arroz-doce com maçã",
+          "Sardinha com farofa de cenoura",
+          "Torrada de ricota e goiaba",
+          "Torta rápida de abobrinha e aveia"
+        ],
+        "reviewStatus": "pending",
+        "id": "jornada:30"
+      }
+    ]
+  },
+  "pos": {
+    "title": "Os 10 Pós Selvagens",
+    "items": [
+      {
+        "title": "Maca peruana em pó",
+        "body": "Raiz andina seca e moída, de sabor terroso. Seu uso culinário tradicional não estabelece benefício hormonal.",
+        "steps": [
+          "Confira a espécie declarada e a lista de ingredientes. Não há necessidade de incluí-la para completar a jornada."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "pos:1"
+      },
+      {
+        "title": "Guaraná em pó",
+        "body": "Sementes de guaraná moídas contêm cafeína. A quantidade varia conforme espécie, processamento e porção.",
+        "steps": [
+          "Considere também cafeína de café, chá, energéticos e outros produtos. Evite combinar estimulantes."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "pos:2"
+      },
+      {
+        "title": "Beterraba em pó",
+        "body": "A raiz desidratada concentra cor e sabor. Estudos de produtos padronizados não permitem atribuir o mesmo resultado a todo pó culinário.",
+        "steps": [
+          "Em massas e molhos, prefira a raiz fresca se estiver mais barata. Leia o rótulo para distinguir pó integral de extratos."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "pos:3"
+      },
+      {
+        "title": "Ginseng em pó",
+        "body": "Preparação de raiz cujo nome pode designar diferentes espécies. Resultados clínicos dependem da espécie e do preparo investigados.",
+        "steps": [
+          "Pode interagir com medicamentos e afetar sono ou glicemia. Consulte profissional antes de usar um suplemento."
+        ],
+        "source": "https://www.nccih.nih.gov/health/asian-ginseng",
+        "reviewStatus": "pending",
+        "id": "pos:4"
+      },
+      {
+        "title": "Cacau 100% em pó",
+        "body": "Obtido de sementes de cacau processadas. Traz amargor a cremes, mingaus e massas; contém teobromina e alguma cafeína.",
+        "steps": [
+          "Leia a lista de ingredientes para distinguir cacau puro de achocolatado. Observe tolerância a estimulantes."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "pos:5"
+      },
+      {
+        "title": "Matcha em pó",
+        "body": "Folhas de chá verde moídas. A bebida contém cafeína e difere de extratos concentrados vendidos em cápsulas.",
+        "steps": [
+          "Considere a cafeína total do dia. Extratos concentrados têm perfil de risco diferente da bebida."
+        ],
+        "source": "https://www.nccih.nih.gov/health/green-tea",
+        "reviewStatus": "pending",
+        "id": "pos:6"
+      },
+      {
+        "title": "Gengibre em pó",
+        "body": "Rizoma seco e moído, usado como especiaria em bolos, caldos e bebidas. Sabor e concentração diferem do gengibre fresco.",
+        "steps": [
+          "Pode causar desconforto gastrointestinal. Verifique uso de suplementos concentrados com profissional se utiliza medicamentos."
+        ],
+        "source": "https://www.nccih.nih.gov/health/ginger",
+        "reviewStatus": "pending",
+        "id": "pos:7"
+      },
+      {
+        "title": "Farinha de semente de abóbora",
+        "body": "Sementes moídas acrescentam textura e sabor a massas. A composição varia com a retirada de óleo e com o processamento.",
+        "steps": [
+          "Compare o preço da semente com o da farinha. Guarde tampado e observe orientações do fabricante."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "pos:8"
+      },
+      {
+        "title": "Proteína de soja em pó",
+        "body": "Ingrediente obtido da soja, comercializado em formas com concentrações variadas de proteína. Distingue-se da soja em grão e da proteína texturizada.",
+        "steps": [
+          "Contém soja. Confira alergênicos, aditivos e indicação culinária do produto antes de preparar."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "pos:9"
+      },
+      {
+        "title": "Aveia em pó",
+        "body": "Aveia moída usada para engrossar cremes ou compor massas. O teor de fibras depende da porção e da parte do grão utilizada.",
+        "steps": [
+          "Confira a declaração de glúten e traços no rótulo quando houver necessidade de restrição."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_alimentar_populacao_brasileira_2ed.pdf",
+        "reviewStatus": "pending",
+        "id": "pos:10"
+      }
+    ]
+  },
+  "vitalidade": {
+    "title": "Código da Vitalidade Masculina",
+    "items": [
+      {
+        "title": "Zinco",
+        "category": "Mineral",
+        "body": "Participa da síntese de proteínas e da função imune. Carnes e feijões são fontes alimentares.",
+        "steps": [
+          "Arroz com feijão e carne moída.",
+          "O uso excessivo de suplementos pode prejudicar o aproveitamento de cobre."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/Zinc-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:1"
+      },
+      {
+        "title": "Vitamina D3",
+        "category": "Vitamina",
+        "body": "Participa da absorção de cálcio e da saúde óssea. Peixes gordurosos são exemplos de fontes alimentares.",
+        "steps": [
+          "Sardinha com arroz e couve.",
+          "Excesso por suplementos pode elevar o cálcio no sangue e prejudicar os rins."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:2"
+      },
+      {
+        "title": "Vitamina K2",
+        "category": "Vitamina",
+        "body": "Integra o grupo da vitamina K, envolvido na coagulação e em proteínas do tecido ósseo. Alguns alimentos fermentados fornecem menaquinonas.",
+        "steps": [
+          "Inclua alimentos variados e observe os hábitos combinados com sua equipe de saúde.",
+          "Quem usa varfarina deve conversar com a equipe de saúde antes de mudanças importantes na ingestão de vitamina K."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/VitaminK-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:3"
+      },
+      {
+        "title": "Magnésio",
+        "category": "Mineral",
+        "body": "Participa do funcionamento muscular e nervoso. Feijões, sementes e cereais integrais fornecem o mineral.",
+        "steps": [
+          "Lentilha com arroz integral.",
+          "Suplementos merecem cuidado especial em quem tem comprometimento da função renal."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/Magnesium-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:4"
+      },
+      {
+        "title": "Vitamina B6",
+        "category": "Vitamina",
+        "body": "Participa do metabolismo de aminoácidos. Frango, grão-de-bico e batata são exemplos de fontes.",
+        "steps": [
+          "Frango e batatas ao forno.",
+          "Doses suplementares elevadas e prolongadas podem causar lesões nos nervos."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/VitaminB6-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:5"
+      },
+      {
+        "title": "Vitamina B12",
+        "category": "Vitamina",
+        "body": "Participa da formação de células sanguíneas e da função nervosa. Alimentos de origem animal e produtos fortificados podem fornecê-la.",
+        "steps": [
+          "Ovos com queijo ou uma opção fortificada de composição conhecida.",
+          "Padrões alimentares sem fontes confiáveis exigem avaliação individual."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:6"
+      },
+      {
+        "title": "Vitamina B9",
+        "category": "Vitamina",
+        "body": "O folato participa da divisão celular. Feijões e folhas verde-escuras contribuem para sua ingestão.",
+        "steps": [
+          "Feijão com couve refogada.",
+          "Altas doses de ácido fólico podem ocultar sinais hematológicos de deficiência de B12."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/Folate-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:7"
+      },
+      {
+        "title": "Selênio",
+        "category": "Mineral",
+        "body": "Integra proteínas que participam da proteção antioxidante. Peixes, ovos e castanhas são fontes com teores variáveis.",
+        "steps": [
+          "Peixe assado com legumes.",
+          "O excesso prolongado pode afetar cabelos e unhas. A concentração nas castanhas varia."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/Selenium-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:8"
+      },
+      {
+        "title": "Vitamina C",
+        "category": "Vitamina",
+        "body": "Participa da formação de colágeno e favorece a absorção do ferro de origem vegetal. Acerola, laranja e goiaba são fontes.",
+        "steps": [
+          "Feijão acompanhado de laranja.",
+          "Doses suplementares elevadas podem causar desconforto gastrointestinal."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:9"
+      },
+      {
+        "title": "Vitamina E",
+        "category": "Vitamina",
+        "body": "Atua na proteção das membranas celulares. Óleos vegetais e sementes fornecem vitamina E.",
+        "steps": [
+          "Salada com sementes de girassol.",
+          "Suplementos em doses elevadas podem aumentar o risco de sangramento."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/VitaminE-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:10"
+      },
+      {
+        "title": "Vitamina A",
+        "category": "Vitamina",
+        "body": "Participa da visão e da função imune. Cenoura e abóbora oferecem carotenoides precursores.",
+        "steps": [
+          "Quibebe de abóbora com ovo.",
+          "Excesso de vitamina A pré-formada em suplementos pode ser tóxico."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/VitaminA-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:11"
+      },
+      {
+        "title": "Iodo",
+        "category": "Mineral",
+        "body": "É utilizado pela tireoide para produzir hormônios. O sal iodado pode contribuir para a ingestão.",
+        "steps": [
+          "Use o sal iodado habitual com moderação no preparo do feijão.",
+          "Ingestão excessiva pode afetar o funcionamento da tireoide."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/Iodine-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:12"
+      },
+      {
+        "title": "Ômega 3",
+        "category": "Ácido graxo",
+        "body": "Família de gorduras que inclui ALA, EPA e DHA. Linhaça fornece ALA; sardinha fornece EPA e DHA.",
+        "steps": [
+          "Sardinha ao molho de tomate.",
+          "Avalie suplementos com sua equipe de saúde quando usar medicamentos ou preparar-se para cirurgia."
+        ],
+        "source": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/",
+        "reviewStatus": "pending",
+        "id": "vitalidade:13"
+      },
+      {
+        "id": "vitalidade:habito:1",
+        "title": "Como a testosterona funciona",
+        "body": "A testosterona é um hormônio presente no organismo. Sua ação participa, entre outras funções, da manutenção muscular e da função reprodutiva. A interpretação de sintomas e exames considera o contexto de cada pessoa.",
+        "steps": [
+          "Anote as questões que pretende esclarecer com o profissional que acompanha você."
+        ],
+        "category": "Hábitos e saúde masculina",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "vitalidade:habito:2",
+        "title": "Alimentação e saúde hormonal",
+        "body": "Uma rotina alimentar variada contribui para a oferta de energia e nutrientes. A necessidade de investigação hormonal é uma questão clínica. Promessas que associam um único ingrediente a resultados garantidos merecem cautela.",
+        "steps": [
+          "Compare o custo de um produto anunciado com o de refeições que você já prepara."
+        ],
+        "category": "Hábitos e saúde masculina",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "vitalidade:habito:3",
+        "title": "Sono e recuperação",
+        "body": "A regularidade do descanso faz parte do cuidado cotidiano. Horários de trabalho e responsabilidades de casa podem limitar a oportunidade de dormir.",
+        "steps": [
+          "Observe qual etapa da sua noite poderia ser antecipada sem comprometer o descanso."
+        ],
+        "category": "Hábitos e saúde masculina",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "vitalidade:habito:4",
+        "title": "Exercícios e saúde masculina",
+        "body": "A atividade física tem formatos diversos, de deslocamentos a exercícios estruturados. Começar em um nível confortável e respeitar limitações ajuda a tornar o movimento parte da rotina.",
+        "steps": [
+          "Liste uma atividade que você gosta e pode adaptar."
+        ],
+        "category": "Hábitos e saúde masculina",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "vitalidade:habito:5",
+        "title": "Estresse e hábitos",
+        "body": "Semanas exigentes podem alterar os horários das refeições e o espaço para descanso. Ter um preparo simples já conhecido reduz decisões nesses dias.",
+        "steps": [
+          "Escolha uma receita curta e mantenha os ingredientes básicos na lista de compras."
+        ],
+        "category": "Hábitos e saúde masculina",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "vitalidade:habito:6",
+        "title": "Quando procurar avaliação profissional",
+        "body": "Mudanças persistentes em energia ou função sexual têm possíveis causas diferentes. Um profissional pode avaliar história, sintomas, medicamentos e a necessidade de exames.",
+        "steps": [
+          "Leve uma lista de produtos e medicamentos em uso para a consulta. Evite iniciar hormônios por conta própria."
+        ],
+        "category": "Hábitos e saúde masculina",
+        "reviewStatus": "pending"
+      }
+    ]
+  },
+  "elixires": {
+    "title": "Elixires Ancestrais",
+    "items": [
+      {
+        "title": "Vitamina de banana e aveia",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 banana",
+          "¾ xícara de leite",
+          "1 colher de aveia"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite, aveia",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:1"
+      },
+      {
+        "title": "Manga com iogurte",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ manga",
+          "½ xícara de iogurte",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:2"
+      },
+      {
+        "title": "Mamão com laranja",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ mamão papaia",
+          "suco de 1 laranja",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:3"
+      },
+      {
+        "title": "Abacate com cacau",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Contém cafeína.",
+        "ingredients": [
+          "¼ abacate pequeno",
+          "¾ xícara de leite",
+          "1 colher de chá de cacau"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:4"
+      },
+      {
+        "title": "Morango com coalhada",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ xícara de morango",
+          "½ xícara de coalhada",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:5"
+      },
+      {
+        "title": "Goiaba com limão",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 goiaba",
+          "¾ xícara de água",
+          "1 colher de chá de limão"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:6"
+      },
+      {
+        "title": "Abacaxi com hortelã",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 rodela de abacaxi",
+          "¾ xícara de água",
+          "3 folhas de hortelã"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:7"
+      },
+      {
+        "title": "Melancia com gengibre",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 xícara de melancia",
+          "1 fatia fina de gengibre",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:8"
+      },
+      {
+        "title": "Melão com manjericão",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 xícara de melão",
+          "2 folhas de manjericão",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:9"
+      },
+      {
+        "title": "Limonada com maracujá",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "suco de ½ limão",
+          "2 colheres de polpa de maracujá",
+          "¾ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:10"
+      },
+      {
+        "title": "Caju com laranja",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 caju sem castanha",
+          "suco de 1 laranja",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:11"
+      },
+      {
+        "title": "Acerola com manga",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ xícara de acerola sem caroços",
+          "¼ manga",
+          "¾ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:12"
+      },
+      {
+        "title": "Pitanga com melão",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "¼ xícara de pitanga sem caroços",
+          "½ xícara de melão",
+          "½ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:13"
+      },
+      {
+        "title": "Tangerina com cenoura",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "suco de 2 tangerinas",
+          "¼ cenoura ralada",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:14"
+      },
+      {
+        "title": "Água de coco com abacaxi",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "¾ xícara de água de coco",
+          "1 rodela de abacaxi"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:15"
+      },
+      {
+        "title": "Banana com amendoim",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 banana pequena",
+          "1 colher de chá de pasta de amendoim",
+          "¾ xícara de leite"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite, amendoim",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:16"
+      },
+      {
+        "title": "Café gelado com leite",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Contém cafeína.",
+        "ingredients": [
+          "¼ xícara de café coado frio",
+          "¾ xícara de leite",
+          "2 cubos de gelo"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:17"
+      },
+      {
+        "title": "Leite com canela e maçã",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ maçã sem sementes",
+          "¾ xícara de leite",
+          "1 pitada de canela"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:18"
+      },
+      {
+        "title": "Bebida de pera e aveia",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 pera pequena sem sementes",
+          "1 colher de aveia",
+          "¾ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "aveia",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:19"
+      },
+      {
+        "title": "Batida de coco e mamão",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ xícara de mamão",
+          "¼ xícara de leite de coco",
+          "½ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:20"
+      },
+      {
+        "title": "Frutas vermelhas e iogurte",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ xícara de frutas vermelhas",
+          "½ xícara de iogurte",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:21"
+      },
+      {
+        "title": "Bebida de maracujá e banana",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 banana",
+          "2 colheres de polpa de maracujá peneirada",
+          "¾ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:22"
+      },
+      {
+        "title": "Melancia com limão",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 xícara de melancia",
+          "1 colher de chá de limão",
+          "2 cubos de gelo"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:23"
+      },
+      {
+        "title": "Manga com gengibre",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ manga",
+          "1 fatia fina de gengibre",
+          "¾ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:24"
+      },
+      {
+        "title": "Pêssego com leite",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 pêssego sem caroço",
+          "¾ xícara de leite",
+          "1 pitada de canela"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:25"
+      },
+      {
+        "title": "Uva com água de coco",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "½ xícara de uvas sem sementes",
+          "¾ xícara de água de coco"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:26"
+      },
+      {
+        "title": "Laranja com beterraba",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "suco de 2 laranjas",
+          "¼ beterraba pequena ralada",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:27"
+      },
+      {
+        "title": "Ameixa com iogurte",
+        "category": "Vitaminas e shakes",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "2 ameixas frescas sem caroço",
+          "½ xícara de iogurte",
+          "¼ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "leite",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:28"
+      },
+      {
+        "title": "Abacaxi com pepino",
+        "category": "Bebidas de frutas",
+        "body": "Rende um copo. Receita sem ingredientes cafeinados.",
+        "ingredients": [
+          "1 rodela de abacaxi",
+          "¼ pepino",
+          "¾ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:29"
+      },
+      {
+        "title": "Cacau com banana gelada",
+        "category": "Bebidas rápidas",
+        "body": "Rende um copo. Contém cafeína.",
+        "ingredients": [
+          "1 banana congelada",
+          "1 colher de chá de cacau",
+          "¾ xícara de água"
+        ],
+        "minutes": 5,
+        "steps": [
+          "Higienize os ingredientes frescos. Retire partes não comestíveis e corte os ingredientes maiores.",
+          "Bata os ingredientes no liquidificador até incorporar. Ajuste a textura com água e sirva."
+        ],
+        "allergens": "Confira os rótulos e possíveis traços.",
+        "swap": "Use a fruta da estação disponível e ajuste a quantidade de líquido à textura desejada.",
+        "reviewStatus": "pending",
+        "id": "elixires:30"
+      }
+    ]
+  },
+  "treinamento": {
+    "title": "Treinamento Selvagem",
+    "items": [
+      {
+        "title": "Caminhada confortável",
+        "category": "Iniciante · Caminhada",
+        "body": "Escolha trajeto plano e mantenha um ritmo em que consiga conversar. Comece pelo tempo que seja confortável.",
+        "steps": [
+          "Use um percurso mais curto e faça pausas.",
+          "Evite acelerar para acompanhar outra pessoa."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:1"
+      },
+      {
+        "title": "Sentar e levantar",
+        "category": "Iniciante · Fortalecimento",
+        "body": "Em uma cadeira firme encostada na parede, apoie os pés no chão. Levante-se e volte a sentar de forma controlada. A ação trabalha principalmente pernas e quadris.",
+        "steps": [
+          "Apoie as mãos se precisar.",
+          "Evite cadeira com rodízios ou assento instável."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:2"
+      },
+      {
+        "title": "Mobilidade de ombros",
+        "category": "Iniciante · Mobilidade",
+        "body": "Sentado ou em pé, eleve e abaixe os ombros suavemente. Faça círculos pequenos e lentos dentro de uma amplitude confortável.",
+        "steps": [
+          "Reduza o tamanho do círculo.",
+          "Mantenha a respiração natural."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:3"
+      },
+      {
+        "title": "Flexão na parede",
+        "category": "Iniciante · Fortalecimento",
+        "body": "Apoie as mãos numa parede firme na altura do peito. Flexione os cotovelos aproximando o tronco e empurre para voltar. O movimento envolve peito e braços.",
+        "steps": [
+          "Aproxime os pés da parede para reduzir o esforço.",
+          "Evite deixar o quadril cair."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:4"
+      },
+      {
+        "title": "Elevação de calcanhares",
+        "category": "Iniciante · Pernas",
+        "body": "Apoie as mãos numa superfície estável. Eleve os calcanhares e volte devagar, sentindo as panturrilhas trabalhar.",
+        "steps": [
+          "Use apoio dos dois lados se necessário.",
+          "Evite subir com impulso."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:5"
+      },
+      {
+        "title": "Mobilidade de tornozelo",
+        "category": "Iniciante · Mobilidade",
+        "body": "Sentado com apoio, tire um pé do chão e desenhe círculos pequenos com o tornozelo. Alterne o lado.",
+        "steps": [
+          "Diminua a amplitude se houver desconforto.",
+          "Mantenha o movimento lento."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:6"
+      },
+      {
+        "title": "Caminhada variada",
+        "category": "Intermediário · Caminhada",
+        "body": "Em um percurso conhecido, alterne trechos em ritmo habitual e um pouco mais ativo, conforme sua disposição. Mantenha intensidade confortável.",
+        "steps": [
+          "Volte ao ritmo habitual quando quiser.",
+          "Escolha um caminho com boa visibilidade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:7"
+      },
+      {
+        "title": "Agachamento com referência",
+        "category": "Intermediário · Fortalecimento",
+        "body": "Diante de uma cadeira firme, afaste os pés de forma confortável. Dobre quadris e joelhos, aproxime o assento e retorne com controle.",
+        "steps": [
+          "Use a versão de sentar e levantar se precisar.",
+          "Evite prender a respiração."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:8"
+      },
+      {
+        "title": "Alongamento de panturrilha",
+        "category": "Iniciante · Alongamento",
+        "body": "Apoie as mãos na parede e leve um pé para trás sem levantar seu calcanhar. Ajuste a distância até sentir tensão leve, sem dor.",
+        "steps": [
+          "Reduza o passo ou interrompa se desconfortável.",
+          "Evite movimentos de balanço."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:9"
+      },
+      {
+        "title": "Pausa de recuperação",
+        "category": "Todos os níveis · Descanso",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending",
+        "id": "treinamento:10"
+      },
+      {
+        "id": "treinamento:dia:1",
+        "title": "Dia 1 · Caminhada confortável",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Escolha trajeto plano e mantenha um ritmo em que consiga conversar. Comece pelo tempo que seja confortável.",
+        "steps": [
+          "Use um percurso mais curto e faça pausas.",
+          "Evite acelerar para acompanhar outra pessoa."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:2",
+        "title": "Dia 2 · Mobilidade de ombros",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Sentado ou em pé, eleve e abaixe os ombros suavemente. Faça círculos pequenos e lentos dentro de uma amplitude confortável.",
+        "steps": [
+          "Reduza o tamanho do círculo.",
+          "Mantenha a respiração natural."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:3",
+        "title": "Dia 3 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:4",
+        "title": "Dia 4 · Sentar e levantar",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Em uma cadeira firme encostada na parede, apoie os pés no chão. Levante-se e volte a sentar de forma controlada. A ação trabalha principalmente pernas e quadris.",
+        "steps": [
+          "Apoie as mãos se precisar.",
+          "Evite cadeira com rodízios ou assento instável."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:5",
+        "title": "Dia 5 · Caminhada variada",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Em um percurso conhecido, alterne trechos em ritmo habitual e um pouco mais ativo, conforme sua disposição. Mantenha intensidade confortável.",
+        "steps": [
+          "Volte ao ritmo habitual quando quiser.",
+          "Escolha um caminho com boa visibilidade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:6",
+        "title": "Dia 6 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:7",
+        "title": "Dia 7 · Mobilidade de tornozelo",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Sentado com apoio, tire um pé do chão e desenhe círculos pequenos com o tornozelo. Alterne o lado.",
+        "steps": [
+          "Diminua a amplitude se houver desconforto.",
+          "Mantenha o movimento lento."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:8",
+        "title": "Dia 8 · Caminhada confortável",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Escolha trajeto plano e mantenha um ritmo em que consiga conversar. Comece pelo tempo que seja confortável.",
+        "steps": [
+          "Use um percurso mais curto e faça pausas.",
+          "Evite acelerar para acompanhar outra pessoa."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:9",
+        "title": "Dia 9 · Flexão na parede",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Apoie as mãos numa parede firme na altura do peito. Flexione os cotovelos aproximando o tronco e empurre para voltar. O movimento envolve peito e braços.",
+        "steps": [
+          "Aproxime os pés da parede para reduzir o esforço.",
+          "Evite deixar o quadril cair."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:10",
+        "title": "Dia 10 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:11",
+        "title": "Dia 11 · Agachamento com referência",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Diante de uma cadeira firme, afaste os pés de forma confortável. Dobre quadris e joelhos, aproxime o assento e retorne com controle.",
+        "steps": [
+          "Use a versão de sentar e levantar se precisar.",
+          "Evite prender a respiração."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:12",
+        "title": "Dia 12 · Mobilidade de ombros",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Sentado ou em pé, eleve e abaixe os ombros suavemente. Faça círculos pequenos e lentos dentro de uma amplitude confortável.",
+        "steps": [
+          "Reduza o tamanho do círculo.",
+          "Mantenha a respiração natural."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:13",
+        "title": "Dia 13 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:14",
+        "title": "Dia 14 · Caminhada confortável",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Escolha trajeto plano e mantenha um ritmo em que consiga conversar. Comece pelo tempo que seja confortável.",
+        "steps": [
+          "Use um percurso mais curto e faça pausas.",
+          "Evite acelerar para acompanhar outra pessoa."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:15",
+        "title": "Dia 15 · Elevação de calcanhares",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Apoie as mãos numa superfície estável. Eleve os calcanhares e volte devagar, sentindo as panturrilhas trabalhar.",
+        "steps": [
+          "Use apoio dos dois lados se necessário.",
+          "Evite subir com impulso."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:16",
+        "title": "Dia 16 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:17",
+        "title": "Dia 17 · Caminhada variada",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Em um percurso conhecido, alterne trechos em ritmo habitual e um pouco mais ativo, conforme sua disposição. Mantenha intensidade confortável.",
+        "steps": [
+          "Volte ao ritmo habitual quando quiser.",
+          "Escolha um caminho com boa visibilidade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:18",
+        "title": "Dia 18 · Sentar e levantar",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Em uma cadeira firme encostada na parede, apoie os pés no chão. Levante-se e volte a sentar de forma controlada. A ação trabalha principalmente pernas e quadris.",
+        "steps": [
+          "Apoie as mãos se precisar.",
+          "Evite cadeira com rodízios ou assento instável."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:19",
+        "title": "Dia 19 · Alongamento de panturrilha",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Apoie as mãos na parede e leve um pé para trás sem levantar seu calcanhar. Ajuste a distância até sentir tensão leve, sem dor.",
+        "steps": [
+          "Reduza o passo ou interrompa se desconfortável.",
+          "Evite movimentos de balanço."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:20",
+        "title": "Dia 20 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:21",
+        "title": "Dia 21 · Caminhada confortável",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Escolha trajeto plano e mantenha um ritmo em que consiga conversar. Comece pelo tempo que seja confortável.",
+        "steps": [
+          "Use um percurso mais curto e faça pausas.",
+          "Evite acelerar para acompanhar outra pessoa."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:22",
+        "title": "Dia 22 · Agachamento com referência",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Diante de uma cadeira firme, afaste os pés de forma confortável. Dobre quadris e joelhos, aproxime o assento e retorne com controle.",
+        "steps": [
+          "Use a versão de sentar e levantar se precisar.",
+          "Evite prender a respiração."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:23",
+        "title": "Dia 23 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:24",
+        "title": "Dia 24 · Caminhada variada",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Em um percurso conhecido, alterne trechos em ritmo habitual e um pouco mais ativo, conforme sua disposição. Mantenha intensidade confortável.",
+        "steps": [
+          "Volte ao ritmo habitual quando quiser.",
+          "Escolha um caminho com boa visibilidade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:25",
+        "title": "Dia 25 · Flexão na parede",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Apoie as mãos numa parede firme na altura do peito. Flexione os cotovelos aproximando o tronco e empurre para voltar. O movimento envolve peito e braços.",
+        "steps": [
+          "Aproxime os pés da parede para reduzir o esforço.",
+          "Evite deixar o quadril cair."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:26",
+        "title": "Dia 26 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:27",
+        "title": "Dia 27 · Mobilidade de tornozelo",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Sentado com apoio, tire um pé do chão e desenhe círculos pequenos com o tornozelo. Alterne o lado.",
+        "steps": [
+          "Diminua a amplitude se houver desconforto.",
+          "Mantenha o movimento lento."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:28",
+        "title": "Dia 28 · Caminhada confortável",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Escolha trajeto plano e mantenha um ritmo em que consiga conversar. Comece pelo tempo que seja confortável.",
+        "steps": [
+          "Use um percurso mais curto e faça pausas.",
+          "Evite acelerar para acompanhar outra pessoa."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:29",
+        "title": "Dia 29 · Elevação de calcanhares",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Apoie as mãos numa superfície estável. Eleve os calcanhares e volte devagar, sentindo as panturrilhas trabalhar.",
+        "steps": [
+          "Use apoio dos dois lados se necessário.",
+          "Evite subir com impulso."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      },
+      {
+        "id": "treinamento:dia:30",
+        "title": "Dia 30 · Pausa de recuperação",
+        "category": "Trilha opcional de 30 dias",
+        "body": "Reserve um período sem tarefa física programada. Observe sua disposição antes de retomar a próxima atividade.",
+        "steps": [
+          "Escolha descanso completo ou movimento leve que já seja confortável.",
+          "Procure orientação profissional em caso de lesão, limitação relevante ou sintomas durante a atividade."
+        ],
+        "source": "https://bvsms.saude.gov.br/bvs/publicacoes/guia_atividade_fisica_populacao_brasileira.pdf",
+        "reviewStatus": "pending"
+      }
+    ]
+  }
+}
